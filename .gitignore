@@ -125,3 +125,6 @@ temp/
 *.tmp
 *.bak
 *.orig
+
+# Netlify local state
+.netlify/
