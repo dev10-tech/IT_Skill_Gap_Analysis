@@ -1,0 +1,17 @@
+id,analysis_run_id,skill_name,category,industry_demand_percentage,student_skill_percentage,gap_percentage,priority_score,status,recommended_action
+73,7,SQL,Databases,23.64,60.0,-36.36,21.82,Student Surplus,Transition students from academic theory into advanced enterprise specializations
+74,7,Cloud (AWS/Azure/GCP),Cloud Computing,16.2,48.5,-32.3,18.1,Student Surplus,Transition students from academic theory into advanced enterprise specializations
+75,7,"DevOps, Docker & CI/CD",DevOps,15.8,34.0,-18.2,17.9,Student Surplus,Transition students from academic theory into advanced enterprise specializations
+76,7,AI / LLM & Prompt Tools,AI / ML,14.1,47.5,-33.4,17.05,Student Surplus,Transition students from academic theory into advanced enterprise specializations
+77,7,"Data Pipelines & ETL (Spark, Kafka)",Data Engineering,12.4,31.0,-18.6,16.2,Student Surplus,Transition students from academic theory into advanced enterprise specializations
+78,7,Python,Programming Languages,19.82,58.0,-38.18,14.91,Student Surplus,Transition students from academic theory into advanced enterprise specializations
+79,7,Microservices & API Architecture,Backend Architecture,9.5,21.5,-12.0,14.75,Balanced,Maintain curriculum alignment; shift from syntax to production-ready design
+80,7,JavaScript / TypeScript,Frontend / Web,14.5,39.0,-24.5,12.25,Student Surplus,Transition students from academic theory into advanced enterprise specializations
+81,7,Java,Programming Languages,12.13,54.0,-41.87,11.07,Student Surplus,Transition students from academic theory into advanced enterprise specializations
+82,7,"Modern Frameworks (React, Spring Boot, Node)",Full-Stack Frameworks,11.2,26.5,-15.3,10.6,Student Surplus,Transition students from academic theory into advanced enterprise specializations
+83,7,"Automation & Testing Tools (Selenium, Playwright)",Testing / QA,8.5,15.5,-7.0,9.25,Balanced,Maintain curriculum alignment; shift from syntax to production-ready design
+84,7,Cybersecurity & Network Tools,Cybersecurity,8.2,14.0,-5.8,9.1,Balanced,Maintain curriculum alignment; shift from syntax to production-ready design
+85,7,C / C++,Systems Programming,5.8,13.0,-7.2,7.9,Balanced,Maintain curriculum alignment; shift from syntax to production-ready design
+86,7,Go / Rust,Modern Systems,4.8,14.5,-9.7,7.4,Balanced,Maintain curriculum alignment; shift from syntax to production-ready design
+87,7,C# / .NET,Enterprise Platforms,4.5,14.5,-10.0,7.25,Balanced,Maintain curriculum alignment; shift from syntax to production-ready design
+88,7,PHP,Web Development,3.5,14.0,-10.5,6.75,Balanced,Maintain curriculum alignment; shift from syntax to production-ready design

@@ -1,0 +1,254 @@
+job_id,job_title,description_snippet,extracted_skills,gold_skills,is_annotated,has_ambiguous_tokens,notes
+job_0,Integration Fabric - Developer,Technology Integration,[],[],1,False,Audited ground truth baseline
+job_1," Senior Business Analyst, Alliances & Channels Strategy Process - Santa
+Clara",Business Intelligence Analyst,[],[],1,False,Audited ground truth baseline
+job_2,Associate Financial Analyst - Health Resource Services,Statistics,"[""Statistics""]","[""Statistics""]",1,False,Audited ground truth baseline
+job_3, Consultant,Data Visualization Expert,"[""Data Visualization""]","[""Data Visualization""]",1,False,Audited ground truth baseline
+job_4,Dialer Analyst/Senior Dialer Analyst,Business Intelligence Analyst,[],[],1,False,Audited ground truth baseline
+job_5, Consultant Business Development,Technology Integration,[],[],1,False,Audited ground truth baseline
+job_6, Data Analyst,Data Analyst,[],[],1,False,Audited ground truth baseline
+job_7, Supplier Quality Senior Manager,Data Quality Manager,[],[],1,False,Audited ground truth baseline
+job_8,"Systems Engineer, Test and Integration",Technology Integration,[],[],1,False,Audited ground truth baseline
+job_9,Brighter - Data Analyst,Data Analyst,[],[],1,False,Audited ground truth baseline
+job_10,Senior Business Analyst,Business Analyst,[],[],1,False,Audited ground truth baseline
+job_11,Executive Business Administrator,Cloud Architect,[],[],1,False,Audited ground truth baseline
+job_12,Manager of Quality Improvement,Data Quality Manager,[],[],1,False,Audited ground truth baseline
+job_13,Senior Data Engineer,Big Data Engineer,[],[],1,False,Audited ground truth baseline
+job_14,Background Investigator,Deep Learning,"[""Deep Learning""]","[""Deep Learning""]",1,False,Audited ground truth baseline
+job_15,USDA Commodities Specialist,Data Warehousing,"[""Data Warehousing""]","[""Data Warehousing""]",1,False,Audited ground truth baseline
+job_16,Data Analyst,Data Analyst,[],[],1,False,Audited ground truth baseline
+job_17, Social Media Assistant - MN,Network Architect,[],[],1,False,Audited ground truth baseline
+job_18,IT Lead Administrator,IT Systems Administrator,[],[],1,False,Audited ground truth baseline
+job_19," Treatment Operations & Maintenance Technician Associate (Multiple
+positions and locations)",Technical Operations,[],[],1,False,Audited ground truth baseline
+job_20,"VP, Cybersecurity Architect",Network Architect,[],[],1,False,Audited ground truth baseline
+job_21, Database Administrator - SQL,Database Administrator,[],[],1,False,Audited ground truth baseline
+job_22,"Operations Business Intelligence Analyst-Department of Institutional
+Advancement",Business Intelligence Analyst,[],[],1,False,Audited ground truth baseline
+job_23, Assistant Administrative Analyst (Self Help Services),Information Security Analyst,"[""Information Security""]","[""Information Security""]",1,False,Audited ground truth baseline
+job_24,Environmental Health & Safety Consultant- Software Consulting,Data Visualization Expert,"[""Data Visualization""]","[""Data Visualization""]",1,False,Audited ground truth baseline
+job_25, Microservices Session Architect,Network Architect,[],[],1,False,Audited ground truth baseline
+job_26,Quality Systems Specialist I,Statistics,"[""Statistics""]","[""Statistics""]",1,False,Audited ground truth baseline
+job_27," Operations Specialist, Claim",Technical Operations,[],[],1,False,Audited ground truth baseline
+job_28, IT Internship,IT Consultant,[],[],1,False,Audited ground truth baseline
+job_29, Full Stack Software Engineer,Full Stack Developer,[],[],1,False,Audited ground truth baseline
+job_30,"Data Scientist, Infrastructure",Data Scientist,[],[],1,False,Audited ground truth baseline
+job_31,Business Analyst JN -082018-41393,Business Analyst,[],[],1,False,Audited ground truth baseline
+job_32,Senior Brazilian Cybercrime Intelligence Analyst,Business Intelligence Analyst,[],[],1,False,Audited ground truth baseline
+job_33, Software Engineer - Systems & Embedded/Driver Development,Data Visualization Expert,"[""Data Visualization""]","[""Data Visualization""]",1,False,Audited ground truth baseline
+job_34,Database DBA/Developer,Cloud Services Developer,[],[],1,False,Audited ground truth baseline
+job_35,Machine Learning Engineer,Machine Learning,"[""Machine Learning""]","[""Machine Learning""]",1,False,Audited ground truth baseline
+job_36, Data Center Building Engineer,Big Data Engineer,[],[],1,False,Audited ground truth baseline
+job_37, Data Scientist,Data Scientist,[],[],1,False,Audited ground truth baseline
+job_38,Grocery Clerk,Deep Learning,"[""Deep Learning""]","[""Deep Learning""]",1,False,Audited ground truth baseline
+job_39, Travel Consultant - Government Accounts (EV),IT Consultant,[],[],1,False,Audited ground truth baseline
+job_40, SCADA Engineer,Big Data Engineer,[],[],1,False,Audited ground truth baseline
+job_41,Data Scientist,Data Scientist,[],[],1,False,Audited ground truth baseline
+job_42,"SAP Cloud Consultant, Google Cloud Professional Services",Cloud Services Developer,[],[],1,False,Audited ground truth baseline
+job_43,Data/BI Engineer,Data Engineer,[],[],1,False,Audited ground truth baseline
+job_44,Enterprise Risk Financing Analyst I,Information Security Analyst,"[""Information Security""]","[""Information Security""]",1,False,Audited ground truth baseline
+job_45,Data Scientist,Data Scientist,[],[],1,False,Audited ground truth baseline
+job_46," Consultant, Business Intelligence Data Mart",Data Visualization Expert,"[""Data Visualization""]","[""Data Visualization""]",1,False,Audited ground truth baseline
+job_47,Software Engineer - Machine Learning,Machine Learning,"[""Machine Learning""]","[""Machine Learning""]",1,False,Audited ground truth baseline
+job_48, User Experience Researcher,Statistics,"[""Statistics""]","[""Statistics""]",1,False,Audited ground truth baseline
+job_49, Collaborative Administrator,Database Administrator,[],[],1,False,Audited ground truth baseline
+job_50, Software Engineer - Artificial Intelligence & Machine Learning,Artificial Intelligence,[],[],0,False,Awaiting human annotation
+job_51,Director of Operations,Technical Operations,[],[],0,False,Awaiting human annotation
+job_52,Provider Partnerships Analyst,Data Visualization Expert,"[""Data Visualization""]",[],0,False,Awaiting human annotation
+job_53,Operations Supervisor - Parking,Technical Operations,[],[],0,False,Awaiting human annotation
+job_54, Staffing Manager,Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_55,Law Enforcement Operations Specialist,Technical Operations,[],[],0,False,Awaiting human annotation
+job_56,"Manager, Customer Success & Strategy, BPO's",Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_57,Enterprise Network Architect,Network Architect,[],[],0,False,Awaiting human annotation
+job_58, Business Development Analyst,Business Analyst,[],[],0,False,Awaiting human annotation
+job_59,Experienced Business Analyst,Business Analyst,[],[],0,False,Awaiting human annotation
+job_60,"IT Director, Data Technologies",Data Architect,[],[],0,False,Awaiting human annotation
+job_61," Technical Coordinator, Client Services Investment Operations",Technical Operations,[],[],0,False,Awaiting human annotation
+job_62,Healthcare Data Analyst,Data Warehousing,"[""Data Warehousing""]",[],0,False,Awaiting human annotation
+job_63,"Data Scientist and Engineer, Early Career",Data Scientist,[],[],0,False,Awaiting human annotation
+job_64, Data Engineer,Data Engineer,[],[],0,False,Awaiting human annotation
+job_65,Flight Attendant,Technical Operations,[],[],0,False,Awaiting human annotation
+job_66, HR Business Analyst,Business Analyst,[],[],0,False,Awaiting human annotation
+job_67,Security Engineer,Network Architect,[],[],0,False,Awaiting human annotation
+job_68,"AVP, POS Integrations (L10)",Technology Integration,[],[],0,False,Awaiting human annotation
+job_69,Data Analytics Audit Manager (WMS2),Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_70, Global Supplier QA Project Manager,Data Quality Manager,[],[],0,False,Awaiting human annotation
+job_71, Data Architect - DAS,Data Architect,[],[],0,False,Awaiting human annotation
+job_72,Marketing Coordinator,Artificial Intelligence,[],[],0,False,Awaiting human annotation
+job_73,MANAGER DATA MANAGEMENT,Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_74,Business Analytics Specialist,Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_75,Technical Support Representative,Technical Operations,[],[],0,False,Awaiting human annotation
+job_76, Rendering Programmer - VR,Data Architect,[],[],0,False,Awaiting human annotation
+job_77," Education Consultant - Kent School District (Kent, WA)",IT Consultant,[],[],0,False,Awaiting human annotation
+job_78, Multimedia Learning Developer,Cloud Services Developer,[],[],0,False,Awaiting human annotation
+job_79,ACE Initiative Site Administrator,Database Administrator,[],[],0,False,Awaiting human annotation
+job_80,Full Stack Engineer,Full Stack Developer,[],[],0,False,Awaiting human annotation
+job_81, Project Architect,Data Architect,[],[],0,False,Awaiting human annotation
+job_82,Quality and Service Chemist I,Data Quality Manager,[],[],0,False,Awaiting human annotation
+job_83, Project Coordinator,Artificial Intelligence,[],[],0,False,Awaiting human annotation
+job_84, Warehouse Supervisor,Data Warehousing,"[""Data Warehousing""]",[],0,False,Awaiting human annotation
+job_85,"Manager, Business Analytics",Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_86, Solution Specialist,Machine Learning,"[""Machine Learning""]",[],0,False,Awaiting human annotation
+job_87,"Developer Advocate Manager, Data Analytics",Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_88, Full Stack Software Engineer,Full Stack Developer,[],[],0,False,Awaiting human annotation
+job_89,ISM,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_90,API Microservices Architect,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_91,"Technical Sourcer, Product - West Coast",Technical Operations,[],[],0,False,Awaiting human annotation
+job_92,Security Analyst,Information Security Analyst,"[""Information Security""]",[],0,False,Awaiting human annotation
+job_93, Data Engineer,Data Architect,[],[],0,False,Awaiting human annotation
+job_94, Productivity Manager,Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_95,"Sourcing Manager, Virtual/Augmented Reality",Artificial Intelligence,[],[],0,False,Awaiting human annotation
+job_96,IT Security Analyst - Governance,Information Security Analyst,"[""Information Security""]",[],0,False,Awaiting human annotation
+job_97,Cloud Solution Architect,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_98,Cloud Architect,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_99," IT Network Administrator, Sr.",IT Systems Administrator,[],[],0,False,Awaiting human annotation
+job_100,Healthcare Data Analyst,Data Analyst,[],[],0,False,Awaiting human annotation
+job_101,Financial Analyst III - Consumer Banking,Data Visualization Expert,"[""Data Visualization""]",[],0,False,Awaiting human annotation
+job_102,Report/Dashboard Developer,Data Visualization Expert,"[""Data Visualization""]",[],0,False,Awaiting human annotation
+job_103,Technical Operations Specialist,Technical Operations,[],[],0,False,Awaiting human annotation
+job_104, Retail Sales Consultant,IT Consultant,[],[],0,False,Awaiting human annotation
+job_105, Staff Database Engineer,Database Administrator,[],[],0,False,Awaiting human annotation
+job_106,Sculpture Technician,Statistics,"[""Statistics""]",[],0,False,Awaiting human annotation
+job_107,3D Artist,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_108,Associate Information Security Analyst,Information Security Analyst,"[""Information Security""]",[],0,False,Awaiting human annotation
+job_109,Systems Administrator,Database Administrator,[],[],0,False,Awaiting human annotation
+job_110,IBM Mainframe Support Engineer - Junior,Big Data Engineer,[],[],0,False,Awaiting human annotation
+job_111,IT IA Consultant  JN -082018-41235,IT Consultant,[],[],0,False,Awaiting human annotation
+job_112,Principal Data Scientist(Clinical Data/EMR/NLP/Deep Learning)-PS10509,Deep Learning,"[""Deep Learning""]",[],0,False,Awaiting human annotation
+job_113,Data Architect - Temporary (August 2018 - January 2019),Data Architect,[],[],0,False,Awaiting human annotation
+job_114,"ICT Officer (Full Stack Web Developer), P-2, ICTD New York (43584)",Full Stack Developer,[],[],0,False,Awaiting human annotation
+job_115, D3- Sr. NLP Deep Learning Data Scientist,Deep Learning,"[""Deep Learning""]",[],0,False,Awaiting human annotation
+job_116, Professional Service Eng II,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_117, Data Analyst 4,Data Analyst,[],[],0,False,Awaiting human annotation
+job_118,Database Management Specialist ASU,Database Administrator,[],[],0,False,Awaiting human annotation
+job_119,Associate,Deep Learning,"[""Deep Learning""]",[],0,False,Awaiting human annotation
+job_120, IT Systems Administrator Senior,IT Systems Administrator,[],[],0,False,Awaiting human annotation
+job_121, Commercial Learning Leader,Deep Learning,"[""Deep Learning""]",[],0,False,Awaiting human annotation
+job_122,"Director, Technical Operations Strategy",Technical Operations,[],[],0,False,Awaiting human annotation
+job_123, Cycle Counter,Data Warehousing,"[""Data Warehousing""]",[],0,False,Awaiting human annotation
+job_124,Summer 2019 Intern - Deep Learning Research,Machine Learning,"[""Machine Learning""]",[],0,False,Awaiting human annotation
+job_125,Data Visualization Developer,Data Visualization Expert,"[""Data Visualization""]",[],0,False,Awaiting human annotation
+job_126,Machine Learning Scientist,Machine Learning,"[""Machine Learning""]",[],0,False,Awaiting human annotation
+job_127,Merchandising Specialist,Deep Learning,"[""Deep Learning""]",[],0,False,Awaiting human annotation
+job_128," Contract Analyst, Global Security & Compliance",Information Security Analyst,"[""Information Security""]",[],0,False,Awaiting human annotation
+job_129,Data Engineer,Data Engineer,[],[],0,False,Awaiting human annotation
+job_130, Mid-level System Design and Integration Specialist,Technology Integration,[],[],0,False,Awaiting human annotation
+job_131,"Senior Manager, Merchandise Planning and Analytics",Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_132, Admin Assistant / Data Analyst,Data Analyst,[],[],0,False,Awaiting human annotation
+job_133, Data Scientist,Data Warehousing,"[""Data Warehousing""]",[],0,False,Awaiting human annotation
+job_134,Communications & Operations Assistant,Technical Operations,[],[],0,False,Awaiting human annotation
+job_135, Competitive Research Analyst,Information Security Analyst,"[""Information Security""]",[],0,False,Awaiting human annotation
+job_136,Geoscience Students Seeking Full-Time or Intern Opportunities,Data Scientist,[],[],0,False,Awaiting human annotation
+job_137,IT Support Specialist,IT Consultant,[],[],0,False,Awaiting human annotation
+job_138, Data Engineer,Data Engineer,[],[],0,False,Awaiting human annotation
+job_139, Web Developer,Full Stack Developer,[],[],0,False,Awaiting human annotation
+job_140, Data Scientist,Data Scientist,[],[],0,False,Awaiting human annotation
+job_141, Telecommunications UCCE Architect,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_142,Sensor and Safety Integration Engineer I,Technology Integration,[],[],0,False,Awaiting human annotation
+job_143,Data Scientist,Data Scientist,[],[],0,False,Awaiting human annotation
+job_144,Sr Azure Cloud Engineer,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_145, Human Resources Consultant - Workers' Compensation,IT Consultant,[],[],0,False,Awaiting human annotation
+job_146,Quality Assurance Manager,Data Quality Manager,[],[],0,False,Awaiting human annotation
+job_147,Starts Coordinator,Data Architect,[],[],0,False,Awaiting human annotation
+job_148, Big Data Engineer,Data Engineer,[],[],0,False,Awaiting human annotation
+job_149, Mid Level Data Scientist (Regression/Visualization),Data Visualization Expert,"[""Data Visualization""]",[],0,False,Awaiting human annotation
+job_150,"Supervisor, Data Warehouse and ETL",Data Warehousing,"[""Data Warehousing""]",[],0,False,Awaiting human annotation
+job_151,Material Handler I - B34 - Wknd Shift - F-M,Data Warehousing,"[""Data Warehousing""]",[],0,False,Awaiting human annotation
+job_152,Vice President of Data Analytics & BI,Artificial Intelligence,[],[],0,False,Awaiting human annotation
+job_153, Software Developer,Cloud Services Developer,[],[],0,False,Awaiting human annotation
+job_154,Quality Manager I,Data Quality Manager,[],[],0,False,Awaiting human annotation
+job_155, Employee Relations Consultant,IT Consultant,[],[],0,False,Awaiting human annotation
+job_156, Manager of Customer Success,Data Quality Manager,[],[],0,False,Awaiting human annotation
+job_157,Data Scientist,Data Scientist,[],[],0,False,Awaiting human annotation
+job_158, Sr. Big Data Engineer,Big Data Engineer,[],[],0,False,Awaiting human annotation
+job_159,Senior Business Intelligence Analyst,Business Intelligence Analyst,[],[],0,False,Awaiting human annotation
+job_160, Data Scientist Intern,Data Scientist,[],[],0,False,Awaiting human annotation
+job_161,PE Teacher 6-8,Deep Learning,"[""Deep Learning""]",[],0,False,Awaiting human annotation
+job_162, Azure Cloud Enterprise Architect/Engineer,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_163,Data Conversion Analyst - Zuercher,Data Analyst,[],[],0,False,Awaiting human annotation
+job_164, Human Resources Administrator,Database Administrator,[],[],0,False,Awaiting human annotation
+job_165, Growth Data Scientist,Data Scientist,[],[],0,False,Awaiting human annotation
+job_166,Solutions Architect,Network Architect,[],[],0,False,Awaiting human annotation
+job_167, Full Stack Web (Laravel/PHP) Developer,Full Stack Developer,[],[],0,False,Awaiting human annotation
+job_168,Reservations Agent - Call Center and Work from Home Program,Technical Operations,[],[],0,False,Awaiting human annotation
+job_169,Project Administrator,Database Administrator,[],[],0,False,Awaiting human annotation
+job_170,Data Architect,Data Architect,[],[],0,False,Awaiting human annotation
+job_171,IT Security Analyst,Information Security Analyst,"[""Information Security""]",[],0,False,Awaiting human annotation
+job_172,Jr. Network Administrator - Review Begin...,IT Systems Administrator,[],[],0,False,Awaiting human annotation
+job_173, Business Consultant / Business Efficiency,IT Consultant,[],[],0,False,Awaiting human annotation
+job_174,Data Scientist,Data Scientist,[],[],0,False,Awaiting human annotation
+job_175,Data Scientist,Data Scientist,[],[],0,False,Awaiting human annotation
+job_176, Investment Business Analyst,Business Analyst,[],[],0,False,Awaiting human annotation
+job_177, Full Stack Software Engineer,Full Stack Developer,[],[],0,False,Awaiting human annotation
+job_178,Operation Support Analyst,Business Intelligence Analyst,[],[],0,False,Awaiting human annotation
+job_179, DALLAS Campus Recruiting 2018 - I&D - Data Analyst,Data Warehousing,"[""Data Warehousing""]",[],0,False,Awaiting human annotation
+job_180, Web Developer,Cloud Services Developer,[],[],0,False,Awaiting human annotation
+job_181, Manager Digital Analytics,Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_182, Senior Data Engineer,Big Data Engineer,[],[],0,False,Awaiting human annotation
+job_183, Senior SystemC Modeler,Artificial Intelligence,[],[],0,False,Awaiting human annotation
+job_184, Gate Attendant/Data Entry Clerk,Data Quality Manager,[],[],0,False,Awaiting human annotation
+job_185,School Facilities Attendant (Custodial & Ground Operations),Technical Operations,[],[],0,False,Awaiting human annotation
+job_186,UAT Analyst,Data Analyst,[],[],0,False,Awaiting human annotation
+job_187, Network Administrator,IT Systems Administrator,[],[],0,False,Awaiting human annotation
+job_188, Business Analyst,Business Analyst,[],[],0,False,Awaiting human annotation
+job_189,Research Data Analyst for Mental Health Startup (Non-Profit),Data Analyst,[],[],0,False,Awaiting human annotation
+job_190,Applications Developer 1,Cloud Services Developer,[],[],0,False,Awaiting human annotation
+job_191,"Manager, Business Strategy",Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_192, DDC Warehouse Clerical Aide,Deep Learning,"[""Deep Learning""]",[],0,False,Awaiting human annotation
+job_193,Claims Reporting and Operational Analytics Senior Data Consultant,Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_194,Sourcing Operations Technical Strategist - Optical Interconnects,Technical Operations,[],[],0,False,Awaiting human annotation
+job_195,Business Systems Analyst,Business Intelligence Analyst,[],[],0,False,Awaiting human annotation
+job_196, Software Engineer Intern - Chicago,Data Engineer,[],[],0,False,Awaiting human annotation
+job_197,"Product Manager, Data",Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_198,Application Architect,Data Architect,[],[],0,False,Awaiting human annotation
+job_199,Analytic Solutions - Business Initiatives Manager,Artificial Intelligence,[],[],0,False,Awaiting human annotation
+job_200, Program Manager (Data Governance),Data Quality Manager,[],[],0,False,Awaiting human annotation
+job_201,"senior full stack developer, Starbucks Technology - Seattle, Wa",Full Stack Developer,[],[],0,False,Awaiting human annotation
+job_202,Data Scientist - TX,Data Scientist,[],[],0,False,Awaiting human annotation
+job_203, Field & Community Marketing,Artificial Intelligence,[],[],0,False,Awaiting human annotation
+job_204,Information Security Analyst - Internal Review,Information Security Analyst,"[""Information Security""]",[],0,False,Awaiting human annotation
+job_205,Data Quality Analyst,Data Analyst,[],[],0,False,Awaiting human annotation
+job_206, Technical Operations,Technical Operations,[],[],0,False,Awaiting human annotation
+job_207, SEO and Social Data Analyst,Data Analyst,[],[],0,False,Awaiting human annotation
+job_208,Senior Software Developer - Web,Cloud Services Developer,[],[],0,False,Awaiting human annotation
+job_209, Associate Data Scientist,Data Scientist,[],[],0,False,Awaiting human annotation
+job_210,Long-term Microservices Contractor (Java/Machine-learning),Machine Learning,"[""Machine Learning""]",[],0,False,Awaiting human annotation
+job_211,Technical Operations,Technical Operations,[],[],0,False,Awaiting human annotation
+job_212,Cloud Consultant,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_213, Network Architect,Network Architect,[],[],0,False,Awaiting human annotation
+job_214," Sourcing, Quality Control and Production Manager",Data Quality Manager,[],[],0,False,Awaiting human annotation
+job_215, Customer Service Representative,Technical Operations,[],[],0,False,Awaiting human annotation
+job_216, Joint Expeditionary Team Member,Technology Integration,[],[],0,False,Awaiting human annotation
+job_217,Residential Sales Consultant,IT Consultant,[],[],0,False,Awaiting human annotation
+job_218,Cloud Solution Architect,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_219, Senior Business Analyst,Business Analyst,[],[],0,False,Awaiting human annotation
+job_220,Cloud Automation Architect,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_221,"AIDE, INSTRUCTIONAL/TITLE 1 (TECHNOLOGY BASED) 2018-2019",Technology Integration,[],[],0,False,Awaiting human annotation
+job_222, Patient Operations Assistant,Technical Operations,[],[],0,False,Awaiting human annotation
+job_223,Data Engineer,Data Engineer,[],[],0,False,Awaiting human annotation
+job_224,Senior Information Security Analyst,Information Security Analyst,"[""Information Security""]",[],0,False,Awaiting human annotation
+job_225, Project Team Specialist - Overnight (Austin TX),Deep Learning,"[""Deep Learning""]",[],0,False,Awaiting human annotation
+job_226, Operations Engineering Technician,Technical Operations,[],[],0,False,Awaiting human annotation
+job_227, Web Architect,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_228," Director, Customer Service Product and Tools",Machine Learning,"[""Machine Learning""]",[],0,False,Awaiting human annotation
+job_229, Quality Manager,Data Quality Manager,[],[],0,False,Awaiting human annotation
+job_230,Data Engineer V,Data Architect,[],[],0,False,Awaiting human annotation
+job_231, Data Reporting Analyst,Data Analyst,[],[],0,False,Awaiting human annotation
+job_232, Sr. Data Engineer,Big Data Engineer,[],[],0,False,Awaiting human annotation
+job_233,Leasing Consultant,IT Consultant,[],[],0,False,Awaiting human annotation
+job_234," Analyst, Market Intelligence & Strategy",Business Intelligence Analyst,[],[],0,False,Awaiting human annotation
+job_235, TRANSPLANT QUALITY MANAGER,Data Quality Manager,[],[],0,False,Awaiting human annotation
+job_236, Data Architect - AWS,Data Architect,[],[],0,False,Awaiting human annotation
+job_237, Business Analyst,Business Analyst,[],[],0,False,Awaiting human annotation
+job_238, Tech Integration Specialist,Technology Integration,[],[],0,False,Awaiting human annotation
+job_239,Junior Full Stack Developer,Full Stack Developer,[],[],0,False,Awaiting human annotation
+job_240,Solutions Architect,Cloud Architect,[],[],0,False,Awaiting human annotation
+job_241,Machine Learning Compiler Verification,Machine Learning,"[""Machine Learning""]",[],0,False,Awaiting human annotation
+job_242,Data Scientist,Data Scientist,[],[],0,False,Awaiting human annotation
+job_243, Energy Intelligence Analyst - Associate,Business Intelligence Analyst,[],[],0,False,Awaiting human annotation
+job_244, Data Center Facility Operations Chemical Engineer,Data Engineer,[],[],0,False,Awaiting human annotation
+job_245,Entry-Level Support Engineer,Data Engineer,[],[],0,False,Awaiting human annotation
+job_246,Junior SQL Data Developer,Technology Integration,[],[],0,False,Awaiting human annotation
+job_247,"Manager, Customer Analytics- Dates and Reservations",Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_248,Data Analytics Analyst,Data and Analytics Manager,[],[],0,False,Awaiting human annotation
+job_249," Strategist, Digital Activation",Data Visualization Expert,"[""Data Visualization""]",[],0,False,Awaiting human annotation

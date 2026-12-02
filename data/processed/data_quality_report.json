@@ -1,0 +1,75 @@
+{
+  "source_file": "C:\\Users\\Devendra Nicham\\Downloads\\ITskillGapAnalysis-main\\ITskillGapAnalysis-main\\data\\raw\\JobsDataset.csv",
+  "processing_timestamp_utc": "2026-09-16T02:53:17.478423+00:00",
+  "input_row_count": 10000,
+  "output_row_count": 10000,
+  "input_columns": [
+    "ID",
+    "Query",
+    "Job Title",
+    "Description"
+  ],
+  "output_columns": [
+    "ID",
+    "Query",
+    "Job Title",
+    "Description",
+    "description_raw",
+    "query_clean",
+    "job_title_clean",
+    "description_clean"
+  ],
+  "missing_value_counts": {
+    "ID": 0,
+    "Query": 0,
+    "Job Title": 0,
+    "Description": 0,
+    "description_raw": 0,
+    "query_clean": 0,
+    "job_title_clean": 0,
+    "description_clean": 0
+  },
+  "duplicate_counts": {
+    "input_duplicate_ids": 0,
+    "input_exact_complete_rows": 0,
+    "output_duplicate_ids": 0,
+    "output_exact_complete_rows": 0
+  },
+  "rows_removed": 0,
+  "empty_descriptions": 0,
+  "empty_job_titles": 0,
+  "invalid_ids": 0,
+  "input_validation": {
+    "row_count": 10000,
+    "missing_value_counts": {
+      "ID": 0,
+      "Query": 0,
+      "Job Title": 0,
+      "Description": 0
+    },
+    "duplicate_id_count": 0,
+    "duplicate_complete_row_count": 0,
+    "empty_description_count": 0,
+    "empty_job_title_count": 0,
+    "invalid_id_count": 0
+  },
+  "processed_validation": {
+    "row_count": 10000,
+    "missing_value_counts": {
+      "ID": 0,
+      "Query": 0,
+      "Job Title": 0,
+      "Description": 0,
+      "description_raw": 0,
+      "query_clean": 0,
+      "job_title_clean": 0,
+      "description_clean": 0
+    },
+    "duplicate_id_count": 0,
+    "duplicate_complete_row_count": 0,
+    "empty_description_count": 0,
+    "empty_job_title_count": 0,
+    "invalid_id_count": 0
+  },
+  "processing_status": "success"
+}

@@ -1,0 +1,127 @@
+# ═══════════════════════════════════════════════════════════════════
+# .gitignore — IT Skill Demand and Skill Gap Analysis Platform
+# ═══════════════════════════════════════════════════════════════════
+
+# ─── Raw and Processed Dataset Files ────────────────────────────────
+# The baseline dataset (IT Job Posts Descriptions, CC0) is 10,000
+# job postings. The processed CSV is ~112 MB and the raw CSV is ~37 MB.
+# These exceed GitHub's 100 MB per-file limit and must not be committed.
+#
+# IMPORTANT: These files must remain on the local machine for the
+# analytics pipeline to function. They are NOT deleted by this rule.
+#
+# To acquire the dataset: see data/README.md
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.json
+data/processed/*.csv
+data/processed/*.xlsx
+data/processed/*.parquet
+
+# Allow small documentation and metadata files inside data/
+!data/README.md
+!data/dataset_metadata.json
+!data/processed/data_quality_report.json
+
+# ─── Python ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# pytest
+.pytest_cache/
+.cache/
+*.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# Jupyter
+.ipynb_checkpoints/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ─── Node / Frontend ─────────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.parcel-cache/
+
+# Vite build artifacts
+frontend/dist/
+*.local
+
+# ─── Java / Spring Boot (for when Phase 10 begins) ──────────────────
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+target/
+build/
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+*.gradle.kts.off
+
+# Maven
+.mvn/
+mvn-wrapper.jar
+*.mvn
+
+# ─── Environment and Secrets ─────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+secrets.properties
+application-local.properties
+application-local.yml
+
+# ─── IDE and Editor ──────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ─── OS files ────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+
+# ─── Logs ────────────────────────────────────────────────────────────
+*.log
+logs/
+*.log.*
+
+# ─── Temporary files ─────────────────────────────────────────────────
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig

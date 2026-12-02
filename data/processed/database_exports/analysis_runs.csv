@@ -1,0 +1,2 @@
+id,analysis_type,dataset_version,taxonomy_version,parameters_json,total_jobs,total_survey_respondents,started_at,completed_at,status
+7,full_skill_gap_analysis,1.0.0,1.0.0,,10000,200,2026-11-21T06:27:13.261379+00:00,2026-11-21T06:27:13.261379+00:00,completed

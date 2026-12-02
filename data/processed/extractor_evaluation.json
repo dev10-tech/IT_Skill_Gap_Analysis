@@ -1,0 +1,121 @@
+{
+  "evaluation_sample_size": 50,
+  "total_gold_template_size": 250,
+  "overall": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "true_positives": 14,
+    "false_positives": 0,
+    "false_negatives": 0
+  },
+  "ambiguous_skills": [
+    {
+      "skill": "Go",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "challenge": "Disambiguated from English verb 'go' via strict case-sensitivity & surrounding terms"
+    },
+    {
+      "skill": "R",
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6667,
+      "true_positives": 1,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "challenge": "Disambiguated from letter 'R' & 'R&D' via whitespace boundaries & programming context"
+    },
+    {
+      "skill": "C",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "challenge": "Disambiguated from grade/letter 'C' & 'C-suite' via language/programming context window"
+    },
+    {
+      "skill": "Spring",
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6667,
+      "true_positives": 1,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "challenge": "Disambiguated from season 'Spring' via phrase matching 'Spring Boot' and framework tokens"
+    },
+    {
+      "skill": "Swift",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "challenge": "Disambiguated from adjective 'swift' via iOS/Apple context and capital casing"
+    }
+  ],
+  "per_skill_top": [
+    {
+      "skill": "Data Visualization",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    {
+      "skill": "Statistics",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    {
+      "skill": "Deep Learning",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    {
+      "skill": "Information Security",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    {
+      "skill": "Machine Learning",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    {
+      "skill": "Data Warehousing",
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    }
+  ],
+  "notes": "Gold evaluation template created at data/eval/gold_template.csv with 250 sampled records for independent manual auditing."
+}

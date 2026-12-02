@@ -1,0 +1,1574 @@
+{
+  "algorithm": "TF-IDF + KMeans",
+  "k": 6,
+  "silhouette_score": 0.0508,
+  "random_state": 42,
+  "total_jobs_clustered": 5000,
+  "roles": [
+    {
+      "id": 1,
+      "slug": "fullstack-web",
+      "name": "Full-Stack Web & Frontend Developer",
+      "description": "Builds responsive client-side user interfaces, RESTful services, and modern single-page web applications.",
+      "job_count": 1642,
+      "percentage": 32.84,
+      "top_terms": [
+        "experience",
+        "team",
+        "business",
+        "work",
+        "development",
+        "technology",
+        "cloud",
+        "solutions"
+      ],
+      "must_have_skills": [
+        {
+          "skill": "JavaScript",
+          "frequency": 36,
+          "percentage": 18.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Java",
+          "frequency": 33,
+          "percentage": 16.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "AWS",
+          "frequency": 30,
+          "percentage": 15.0,
+          "tier": "Must-Have"
+        }
+      ],
+      "nice_to_have_skills": [
+        {
+          "skill": "Python",
+          "frequency": 29,
+          "percentage": 14.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "HTML",
+          "frequency": 29,
+          "percentage": 14.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "SQL",
+          "frequency": 28,
+          "percentage": 14.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "CI/CD",
+          "frequency": 28,
+          "percentage": 14.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Linux",
+          "frequency": 27,
+          "percentage": 13.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "CSS",
+          "frequency": 23,
+          "percentage": 11.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Git",
+          "frequency": 19,
+          "percentage": 9.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Windows",
+          "frequency": 18,
+          "percentage": 9.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Microsoft Azure",
+          "frequency": 18,
+          "percentage": 9.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Node.js",
+          "frequency": 16,
+          "percentage": 8.0,
+          "tier": "Nice-to-Have"
+        }
+      ],
+      "all_skills": [
+        {
+          "skill": "JavaScript",
+          "frequency": 36,
+          "percentage": 18.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Java",
+          "frequency": 33,
+          "percentage": 16.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "AWS",
+          "frequency": 30,
+          "percentage": 15.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Python",
+          "frequency": 29,
+          "percentage": 14.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "HTML",
+          "frequency": 29,
+          "percentage": 14.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "SQL",
+          "frequency": 28,
+          "percentage": 14.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "CI/CD",
+          "frequency": 28,
+          "percentage": 14.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Linux",
+          "frequency": 27,
+          "percentage": 13.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "CSS",
+          "frequency": 23,
+          "percentage": 11.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Git",
+          "frequency": 19,
+          "percentage": 9.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Windows",
+          "frequency": 18,
+          "percentage": 9.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Microsoft Azure",
+          "frequency": 18,
+          "percentage": 9.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Node.js",
+          "frequency": 16,
+          "percentage": 8.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "React",
+          "frequency": 15,
+          "percentage": 7.5,
+          "tier": "Optional"
+        },
+        {
+          "skill": "MySQL",
+          "frequency": 13,
+          "percentage": 6.5,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Oracle",
+          "frequency": 13,
+          "percentage": 6.5,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Ruby",
+          "frequency": 12,
+          "percentage": 6.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "PHP",
+          "frequency": 12,
+          "percentage": 6.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Docker",
+          "frequency": 12,
+          "percentage": 6.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Machine Learning",
+          "frequency": 10,
+          "percentage": 5.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "SQL Server",
+          "frequency": 10,
+          "percentage": 5.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "C",
+          "frequency": 10,
+          "percentage": 5.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Angular",
+          "frequency": 10,
+          "percentage": 5.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": ".NET",
+          "frequency": 10,
+          "percentage": 5.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Jenkins",
+          "frequency": 10,
+          "percentage": 5.0,
+          "tier": "Optional"
+        }
+      ],
+      "skill_bundles": [
+        {
+          "bundle": "HTML + JavaScript",
+          "count": 23,
+          "support_pct": 11.5
+        },
+        {
+          "bundle": "CSS + HTML",
+          "count": 17,
+          "support_pct": 8.5
+        },
+        {
+          "bundle": "Java + JavaScript",
+          "count": 14,
+          "support_pct": 7.0
+        },
+        {
+          "bundle": "CSS + JavaScript",
+          "count": 13,
+          "support_pct": 6.5
+        },
+        {
+          "bundle": "AWS + CI/CD",
+          "count": 12,
+          "support_pct": 6.0
+        },
+        {
+          "bundle": "Git + HTML",
+          "count": 11,
+          "support_pct": 5.5
+        },
+        {
+          "bundle": "HTML + Java",
+          "count": 11,
+          "support_pct": 5.5
+        },
+        {
+          "bundle": "Git + JavaScript",
+          "count": 11,
+          "support_pct": 5.5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "qa-automation",
+      "name": "QA & Test Automation Engineer",
+      "description": "Implements automated regression testing frameworks, continuous quality assurance, and end-to-end integration tests.",
+      "job_count": 1544,
+      "percentage": 30.88,
+      "top_terms": [
+        "experience",
+        "work",
+        "required",
+        "ability",
+        "management",
+        "skills",
+        "support",
+        "information"
+      ],
+      "must_have_skills": [
+        {
+          "skill": "SQL",
+          "frequency": 24,
+          "percentage": 12.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Statistics",
+          "frequency": 22,
+          "percentage": 11.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Windows",
+          "frequency": 20,
+          "percentage": 10.0,
+          "tier": "Must-Have"
+        }
+      ],
+      "nice_to_have_skills": [],
+      "all_skills": [
+        {
+          "skill": "SQL",
+          "frequency": 24,
+          "percentage": 12.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Statistics",
+          "frequency": 22,
+          "percentage": 11.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Windows",
+          "frequency": 20,
+          "percentage": 10.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Oracle",
+          "frequency": 10,
+          "percentage": 5.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Python",
+          "frequency": 10,
+          "percentage": 5.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "R",
+          "frequency": 8,
+          "percentage": 4.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "SQL Server",
+          "frequency": 7,
+          "percentage": 3.5,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Linux",
+          "frequency": 7,
+          "percentage": 3.5,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Linux Shell",
+          "frequency": 7,
+          "percentage": 3.5,
+          "tier": "Optional"
+        },
+        {
+          "skill": "C",
+          "frequency": 5,
+          "percentage": 2.5,
+          "tier": "Optional"
+        }
+      ],
+      "skill_bundles": [
+        {
+          "bundle": "SQL + SQL Server",
+          "count": 7,
+          "support_pct": 3.5
+        },
+        {
+          "bundle": "Oracle + SQL",
+          "count": 6,
+          "support_pct": 3.0
+        },
+        {
+          "bundle": "Linux + Linux Shell",
+          "count": 6,
+          "support_pct": 3.0
+        },
+        {
+          "bundle": "SQL + Windows",
+          "count": 5,
+          "support_pct": 2.5
+        },
+        {
+          "bundle": "SQL Server + Windows",
+          "count": 5,
+          "support_pct": 2.5
+        },
+        {
+          "bundle": "Oracle + SQL Server",
+          "count": 4,
+          "support_pct": 2.0
+        },
+        {
+          "bundle": "Linux Shell + Windows",
+          "count": 4,
+          "support_pct": 2.0
+        },
+        {
+          "bundle": "Linux + Python",
+          "count": 4,
+          "support_pct": 2.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "backend-enterprise",
+      "name": "Backend & Enterprise Systems Engineer",
+      "description": "Develops high-throughput microservices, enterprise relational databases, distributed systems, and core APIs.",
+      "job_count": 1119,
+      "percentage": 22.38,
+      "top_terms": [
+        "data",
+        "business",
+        "experience",
+        "analytics",
+        "analysis",
+        "work",
+        "team",
+        "skills"
+      ],
+      "must_have_skills": [
+        {
+          "skill": "SQL",
+          "frequency": 132,
+          "percentage": 66.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Python",
+          "frequency": 76,
+          "percentage": 38.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "R",
+          "frequency": 64,
+          "percentage": 32.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Data Warehousing",
+          "frequency": 57,
+          "percentage": 28.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Statistics",
+          "frequency": 53,
+          "percentage": 26.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Tableau",
+          "frequency": 53,
+          "percentage": 26.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "ETL",
+          "frequency": 47,
+          "percentage": 23.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Data Visualization",
+          "frequency": 46,
+          "percentage": 23.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Machine Learning",
+          "frequency": 40,
+          "percentage": 20.0,
+          "tier": "Must-Have"
+        }
+      ],
+      "nice_to_have_skills": [
+        {
+          "skill": "Hadoop",
+          "frequency": 39,
+          "percentage": 19.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Apache Spark",
+          "frequency": 32,
+          "percentage": 16.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Java",
+          "frequency": 30,
+          "percentage": 15.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "SQL Server",
+          "frequency": 26,
+          "percentage": 13.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Apache Hive",
+          "frequency": 23,
+          "percentage": 11.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Oracle",
+          "frequency": 22,
+          "percentage": 11.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Power BI",
+          "frequency": 19,
+          "percentage": 9.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Scala",
+          "frequency": 18,
+          "percentage": 9.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "AWS",
+          "frequency": 16,
+          "percentage": 8.0,
+          "tier": "Nice-to-Have"
+        }
+      ],
+      "all_skills": [
+        {
+          "skill": "SQL",
+          "frequency": 132,
+          "percentage": 66.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Python",
+          "frequency": 76,
+          "percentage": 38.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "R",
+          "frequency": 64,
+          "percentage": 32.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Data Warehousing",
+          "frequency": 57,
+          "percentage": 28.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Statistics",
+          "frequency": 53,
+          "percentage": 26.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Tableau",
+          "frequency": 53,
+          "percentage": 26.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "ETL",
+          "frequency": 47,
+          "percentage": 23.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Data Visualization",
+          "frequency": 46,
+          "percentage": 23.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Machine Learning",
+          "frequency": 40,
+          "percentage": 20.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Hadoop",
+          "frequency": 39,
+          "percentage": 19.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Apache Spark",
+          "frequency": 32,
+          "percentage": 16.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Java",
+          "frequency": 30,
+          "percentage": 15.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "SQL Server",
+          "frequency": 26,
+          "percentage": 13.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Apache Hive",
+          "frequency": 23,
+          "percentage": 11.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Oracle",
+          "frequency": 22,
+          "percentage": 11.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Power BI",
+          "frequency": 19,
+          "percentage": 9.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Scala",
+          "frequency": 18,
+          "percentage": 9.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "AWS",
+          "frequency": 16,
+          "percentage": 8.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Microsoft Azure",
+          "frequency": 14,
+          "percentage": 7.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Kafka",
+          "frequency": 13,
+          "percentage": 6.5,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Linux",
+          "frequency": 12,
+          "percentage": 6.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "HBase",
+          "frequency": 12,
+          "percentage": 6.0,
+          "tier": "Optional"
+        }
+      ],
+      "skill_bundles": [
+        {
+          "bundle": "Python + SQL",
+          "count": 66,
+          "support_pct": 33.0
+        },
+        {
+          "bundle": "R + SQL",
+          "count": 56,
+          "support_pct": 28.0
+        },
+        {
+          "bundle": "Python + R",
+          "count": 50,
+          "support_pct": 25.0
+        },
+        {
+          "bundle": "SQL + Tableau",
+          "count": 39,
+          "support_pct": 19.5
+        },
+        {
+          "bundle": "SQL + Statistics",
+          "count": 33,
+          "support_pct": 16.5
+        },
+        {
+          "bundle": "Data Warehousing + ETL",
+          "count": 28,
+          "support_pct": 14.0
+        },
+        {
+          "bundle": "Data Warehousing + SQL",
+          "count": 25,
+          "support_pct": 12.5
+        },
+        {
+          "bundle": "R + Statistics",
+          "count": 23,
+          "support_pct": 11.5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "data-ai",
+      "name": "Data Scientist & AI / ML Engineer",
+      "description": "Architects predictive machine learning models, ETL pipelines, big data systems, and generative AI integrations.",
+      "job_count": 299,
+      "percentage": 5.98,
+      "top_terms": [
+        "learning",
+        "machine",
+        "machine learning",
+        "data",
+        "experience",
+        "deep",
+        "algorithms",
+        "science"
+      ],
+      "must_have_skills": [
+        {
+          "skill": "Machine Learning",
+          "frequency": 178,
+          "percentage": 89.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Python",
+          "frequency": 147,
+          "percentage": 73.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Deep Learning",
+          "frequency": 90,
+          "percentage": 45.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "R",
+          "frequency": 87,
+          "percentage": 43.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Statistics",
+          "frequency": 73,
+          "percentage": 36.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Java",
+          "frequency": 61,
+          "percentage": 30.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "C++",
+          "frequency": 61,
+          "percentage": 30.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "TensorFlow",
+          "frequency": 59,
+          "percentage": 29.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Apache Spark",
+          "frequency": 51,
+          "percentage": 25.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "SQL",
+          "frequency": 50,
+          "percentage": 25.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Natural Language Processing",
+          "frequency": 44,
+          "percentage": 22.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Computer Vision",
+          "frequency": 41,
+          "percentage": 20.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Hadoop",
+          "frequency": 40,
+          "percentage": 20.0,
+          "tier": "Must-Have"
+        }
+      ],
+      "nice_to_have_skills": [
+        {
+          "skill": "Scala",
+          "frequency": 32,
+          "percentage": 16.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "AWS",
+          "frequency": 31,
+          "percentage": 15.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "PyTorch",
+          "frequency": 26,
+          "percentage": 13.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "C",
+          "frequency": 26,
+          "percentage": 13.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Scikit-learn",
+          "frequency": 23,
+          "percentage": 11.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Apache Hive",
+          "frequency": 20,
+          "percentage": 10.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Linux",
+          "frequency": 17,
+          "percentage": 8.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Keras",
+          "frequency": 17,
+          "percentage": 8.5,
+          "tier": "Nice-to-Have"
+        }
+      ],
+      "all_skills": [
+        {
+          "skill": "Machine Learning",
+          "frequency": 178,
+          "percentage": 89.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Python",
+          "frequency": 147,
+          "percentage": 73.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Deep Learning",
+          "frequency": 90,
+          "percentage": 45.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "R",
+          "frequency": 87,
+          "percentage": 43.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Statistics",
+          "frequency": 73,
+          "percentage": 36.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Java",
+          "frequency": 61,
+          "percentage": 30.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "C++",
+          "frequency": 61,
+          "percentage": 30.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "TensorFlow",
+          "frequency": 59,
+          "percentage": 29.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Apache Spark",
+          "frequency": 51,
+          "percentage": 25.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "SQL",
+          "frequency": 50,
+          "percentage": 25.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Natural Language Processing",
+          "frequency": 44,
+          "percentage": 22.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Computer Vision",
+          "frequency": 41,
+          "percentage": 20.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Hadoop",
+          "frequency": 40,
+          "percentage": 20.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Scala",
+          "frequency": 32,
+          "percentage": 16.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "AWS",
+          "frequency": 31,
+          "percentage": 15.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "PyTorch",
+          "frequency": 26,
+          "percentage": 13.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "C",
+          "frequency": 26,
+          "percentage": 13.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Scikit-learn",
+          "frequency": 23,
+          "percentage": 11.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Apache Hive",
+          "frequency": 20,
+          "percentage": 10.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Linux",
+          "frequency": 17,
+          "percentage": 8.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Keras",
+          "frequency": 17,
+          "percentage": 8.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "NumPy",
+          "frequency": 13,
+          "percentage": 6.5,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Data Visualization",
+          "frequency": 12,
+          "percentage": 6.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Pandas",
+          "frequency": 12,
+          "percentage": 6.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "JavaScript",
+          "frequency": 11,
+          "percentage": 5.5,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Microsoft Azure",
+          "frequency": 11,
+          "percentage": 5.5,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Git",
+          "frequency": 10,
+          "percentage": 5.0,
+          "tier": "Optional"
+        }
+      ],
+      "skill_bundles": [
+        {
+          "bundle": "Machine Learning + Python",
+          "count": 133,
+          "support_pct": 66.5
+        },
+        {
+          "bundle": "Python + R",
+          "count": 82,
+          "support_pct": 41.0
+        },
+        {
+          "bundle": "Machine Learning + R",
+          "count": 68,
+          "support_pct": 34.0
+        },
+        {
+          "bundle": "Deep Learning + Machine Learning",
+          "count": 66,
+          "support_pct": 33.0
+        },
+        {
+          "bundle": "Java + Machine Learning",
+          "count": 58,
+          "support_pct": 29.0
+        },
+        {
+          "bundle": "Python + Statistics",
+          "count": 55,
+          "support_pct": 27.5
+        },
+        {
+          "bundle": "Python + SQL",
+          "count": 49,
+          "support_pct": 24.5
+        },
+        {
+          "bundle": "R + Statistics",
+          "count": 48,
+          "support_pct": 24.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "systems-security",
+      "name": "Systems & Cybersecurity Specialist",
+      "description": "Oversees network defense, zero-trust protocols, embedded systems programming, and information security compliance.",
+      "job_count": 277,
+      "percentage": 5.54,
+      "top_terms": [
+        "security",
+        "network",
+        "information security",
+        "information",
+        "experience",
+        "systems",
+        "risk",
+        "infrastructure"
+      ],
+      "must_have_skills": [
+        {
+          "skill": "Information Security",
+          "frequency": 96,
+          "percentage": 48.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Windows",
+          "frequency": 66,
+          "percentage": 33.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Cybersecurity",
+          "frequency": 59,
+          "percentage": 29.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Linux",
+          "frequency": 56,
+          "percentage": 28.0,
+          "tier": "Must-Have"
+        }
+      ],
+      "nice_to_have_skills": [
+        {
+          "skill": "SIEM",
+          "frequency": 34,
+          "percentage": 17.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Python",
+          "frequency": 27,
+          "percentage": 13.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "AWS",
+          "frequency": 27,
+          "percentage": 13.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Microsoft Azure",
+          "frequency": 23,
+          "percentage": 11.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "iOS",
+          "frequency": 18,
+          "percentage": 9.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Penetration Testing",
+          "frequency": 16,
+          "percentage": 8.0,
+          "tier": "Nice-to-Have"
+        }
+      ],
+      "all_skills": [
+        {
+          "skill": "Information Security",
+          "frequency": 96,
+          "percentage": 48.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Windows",
+          "frequency": 66,
+          "percentage": 33.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Cybersecurity",
+          "frequency": 59,
+          "percentage": 29.5,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Linux",
+          "frequency": 56,
+          "percentage": 28.0,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "SIEM",
+          "frequency": 34,
+          "percentage": 17.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Python",
+          "frequency": 27,
+          "percentage": 13.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "AWS",
+          "frequency": 27,
+          "percentage": 13.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Microsoft Azure",
+          "frequency": 23,
+          "percentage": 11.5,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "iOS",
+          "frequency": 18,
+          "percentage": 9.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Penetration Testing",
+          "frequency": 16,
+          "percentage": 8.0,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "SQL",
+          "frequency": 14,
+          "percentage": 7.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Machine Learning",
+          "frequency": 14,
+          "percentage": 7.0,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Google Cloud",
+          "frequency": 11,
+          "percentage": 5.5,
+          "tier": "Optional"
+        }
+      ],
+      "skill_bundles": [
+        {
+          "bundle": "Cybersecurity + Information Security",
+          "count": 35,
+          "support_pct": 17.5
+        },
+        {
+          "bundle": "Linux + Windows",
+          "count": 31,
+          "support_pct": 15.5
+        },
+        {
+          "bundle": "Information Security + Linux",
+          "count": 29,
+          "support_pct": 14.5
+        },
+        {
+          "bundle": "Information Security + Windows",
+          "count": 23,
+          "support_pct": 11.5
+        },
+        {
+          "bundle": "Information Security + SIEM",
+          "count": 21,
+          "support_pct": 10.5
+        },
+        {
+          "bundle": "SIEM + Windows",
+          "count": 19,
+          "support_pct": 9.5
+        },
+        {
+          "bundle": "Linux + Python",
+          "count": 16,
+          "support_pct": 8.0
+        },
+        {
+          "bundle": "Information Security + Penetration Testing",
+          "count": 12,
+          "support_pct": 6.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "cloud-devops",
+      "name": "Cloud Architect & DevOps Engineer",
+      "description": "Designs cloud infrastructure, CI/CD automated deployment pipelines, Kubernetes orchestration, and site reliability.",
+      "job_count": 119,
+      "percentage": 2.38,
+      "top_terms": [
+        "google",
+        "resumes",
+        "cloud",
+        "experience",
+        "employees",
+        "products",
+        "technical",
+        "qualifications"
+      ],
+      "must_have_skills": [
+        {
+          "skill": "Google Cloud",
+          "frequency": 48,
+          "percentage": 40.34,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Python",
+          "frequency": 41,
+          "percentage": 34.45,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Java",
+          "frequency": 35,
+          "percentage": 29.41,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Machine Learning",
+          "frequency": 34,
+          "percentage": 28.57,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "SQL",
+          "frequency": 26,
+          "percentage": 21.85,
+          "tier": "Must-Have"
+        }
+      ],
+      "nice_to_have_skills": [
+        {
+          "skill": "C++",
+          "frequency": 22,
+          "percentage": 18.49,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Android",
+          "frequency": 22,
+          "percentage": 18.49,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Go",
+          "frequency": 20,
+          "percentage": 16.81,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "JavaScript",
+          "frequency": 20,
+          "percentage": 16.81,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "C",
+          "frequency": 18,
+          "percentage": 15.13,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Statistics",
+          "frequency": 12,
+          "percentage": 10.08,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Natural Language Processing",
+          "frequency": 10,
+          "percentage": 8.4,
+          "tier": "Nice-to-Have"
+        }
+      ],
+      "all_skills": [
+        {
+          "skill": "Google Cloud",
+          "frequency": 48,
+          "percentage": 40.34,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Python",
+          "frequency": 41,
+          "percentage": 34.45,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Java",
+          "frequency": 35,
+          "percentage": 29.41,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "Machine Learning",
+          "frequency": 34,
+          "percentage": 28.57,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "SQL",
+          "frequency": 26,
+          "percentage": 21.85,
+          "tier": "Must-Have"
+        },
+        {
+          "skill": "C++",
+          "frequency": 22,
+          "percentage": 18.49,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Android",
+          "frequency": 22,
+          "percentage": 18.49,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Go",
+          "frequency": 20,
+          "percentage": 16.81,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "JavaScript",
+          "frequency": 20,
+          "percentage": 16.81,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "C",
+          "frequency": 18,
+          "percentage": 15.13,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Statistics",
+          "frequency": 12,
+          "percentage": 10.08,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "Natural Language Processing",
+          "frequency": 10,
+          "percentage": 8.4,
+          "tier": "Nice-to-Have"
+        },
+        {
+          "skill": "R",
+          "frequency": 9,
+          "percentage": 7.56,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Tableau",
+          "frequency": 9,
+          "percentage": 7.56,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Linux",
+          "frequency": 8,
+          "percentage": 6.72,
+          "tier": "Optional"
+        },
+        {
+          "skill": "CI/CD",
+          "frequency": 8,
+          "percentage": 6.72,
+          "tier": "Optional"
+        },
+        {
+          "skill": "HTML",
+          "frequency": 8,
+          "percentage": 6.72,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Deep Learning",
+          "frequency": 7,
+          "percentage": 5.88,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Hadoop",
+          "frequency": 6,
+          "percentage": 5.04,
+          "tier": "Optional"
+        },
+        {
+          "skill": "ETL",
+          "frequency": 6,
+          "percentage": 5.04,
+          "tier": "Optional"
+        },
+        {
+          "skill": "Data Visualization",
+          "frequency": 6,
+          "percentage": 5.04,
+          "tier": "Optional"
+        }
+      ],
+      "skill_bundles": [
+        {
+          "bundle": "Java + Python",
+          "count": 28,
+          "support_pct": 23.53
+        },
+        {
+          "bundle": "Machine Learning + Python",
+          "count": 21,
+          "support_pct": 17.65
+        },
+        {
+          "bundle": "Google Cloud + Java",
+          "count": 19,
+          "support_pct": 15.97
+        },
+        {
+          "bundle": "C++ + Java",
+          "count": 18,
+          "support_pct": 15.13
+        },
+        {
+          "bundle": "Java + Machine Learning",
+          "count": 18,
+          "support_pct": 15.13
+        },
+        {
+          "bundle": "Java + JavaScript",
+          "count": 16,
+          "support_pct": 13.45
+        },
+        {
+          "bundle": "Google Cloud + JavaScript",
+          "count": 16,
+          "support_pct": 13.45
+        },
+        {
+          "bundle": "C + C++",
+          "count": 15,
+          "support_pct": 12.61
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "timestamp_utc": "2026-10-27T09:38:00.579685+00:00",
+  "phase": "Phase 8 \u2014 Skill Gap Analysis",
+  "metadata": {
+    "total_job_postings": 10000,
+    "survey_respondents": 200,
+    "methodology": "Empirical comparison of market job listings (10,000 Kaggle IT jobs) against primary student survey responses"
+  },
+  "gaps": [
+    {
+      "skill": "SQL",
+      "category": "Databases",
+      "description": "Critical enterprise data querying & RDBMS standard",
+      "industry_demand_pct": 23.64,
+      "demand_ci": [
+        22.82,
+        24.48
+      ],
+      "student_skill_pct": 60.0,
+      "student_ci": [
+        53.08,
+        66.54
+      ],
+      "student_weighted_pct": 43.85,
+      "gap_pct": -36.36,
+      "gap_ci": [
+        -42.86,
+        -29.36
+      ],
+      "weighted_gap_pct": -20.21,
+      "priority_score": 21.82,
+      "status": "Student Surplus",
+      "recommendation": "Transition students from academic theory into advanced enterprise specializations",
+      "respondent_count": 120,
+      "total_respondents": 200
+    },
+    {
+      "skill": "Cloud (AWS/Azure/GCP)",
+      "category": "Cloud Computing",
+      "description": "Multi-cloud infrastructure & deployment architecture",
+      "industry_demand_pct": 16.2,
+      "demand_ci": [
+        15.49,
+        16.94
+      ],
+      "student_skill_pct": 48.5,
+      "student_ci": [
+        41.67,
+        55.39
+      ],
+      "student_weighted_pct": 26.34,
+      "gap_pct": -32.3,
+      "gap_ci": [
+        -39.8,
+        -25.3
+      ],
+      "weighted_gap_pct": -10.14,
+      "priority_score": 18.1,
+      "status": "Student Surplus",
+      "recommendation": "Transition students from academic theory into advanced enterprise specializations",
+      "respondent_count": 97,
+      "total_respondents": 200
+    },
+    {
+      "skill": "DevOps, Docker & CI/CD",
+      "category": "DevOps",
+      "description": "Containerization, orchestration & automated CI/CD pipelines",
+      "industry_demand_pct": 15.8,
+      "demand_ci": [
+        15.1,
+        16.53
+      ],
+      "student_skill_pct": 34.0,
+      "student_ci": [
+        27.79,
+        40.81
+      ],
+      "student_weighted_pct": 19.04,
+      "gap_pct": -18.2,
+      "gap_ci": [
+        -25.2,
+        -11.2
+      ],
+      "weighted_gap_pct": -3.24,
+      "priority_score": 17.9,
+      "status": "Student Surplus",
+      "recommendation": "Transition students from academic theory into advanced enterprise specializations",
+      "respondent_count": 68,
+      "total_respondents": 200
+    },
+    {
+      "skill": "AI / LLM & Prompt Tools",
+      "category": "AI / ML",
+      "description": "Generative AI integration, LLMs, and prompt engineering",
+      "industry_demand_pct": 14.1,
+      "demand_ci": [
+        13.43,
+        14.8
+      ],
+      "student_skill_pct": 47.5,
+      "student_ci": [
+        40.69,
+        54.4
+      ],
+      "student_weighted_pct": 34.58,
+      "gap_pct": -33.4,
+      "gap_ci": [
+        -40.4,
+        -26.4
+      ],
+      "weighted_gap_pct": -20.48,
+      "priority_score": 17.05,
+      "status": "Student Surplus",
+      "recommendation": "Transition students from academic theory into advanced enterprise specializations",
+      "respondent_count": 95,
+      "total_respondents": 200
+    },
+    {
+      "skill": "Data Pipelines & ETL (Spark, Kafka)",
+      "category": "Data Engineering",
+      "description": "Real-time streaming, ETL pipelines & big data systems",
+      "industry_demand_pct": 12.4,
+      "demand_ci": [
+        11.77,
+        13.06
+      ],
+      "student_skill_pct": 31.0,
+      "student_ci": [
+        25.0,
+        37.72
+      ],
+      "student_weighted_pct": 17.9,
+      "gap_pct": -18.6,
+      "gap_ci": [
+        -25.1,
+        -12.1
+      ],
+      "weighted_gap_pct": -5.5,
+      "priority_score": 16.2,
+      "status": "Student Surplus",
+      "recommendation": "Transition students from academic theory into advanced enterprise specializations",
+      "respondent_count": 62,
+      "total_respondents": 200
+    },
+    {
+      "skill": "Python",
+      "category": "Programming Languages",
+      "description": "Dominant language in Data Science, AI/ML, and Automation",
+      "industry_demand_pct": 19.82,
+      "demand_ci": [
+        19.05,
+        20.61
+      ],
+      "student_skill_pct": 58.0,
+      "student_ci": [
+        51.07,
+        64.63
+      ],
+      "student_weighted_pct": 42.36,
+      "gap_pct": -38.18,
+      "gap_ci": [
+        -45.18,
+        -31.18
+      ],
+      "weighted_gap_pct": -22.54,
+      "priority_score": 14.91,
+      "status": "Student Surplus",
+      "recommendation": "Transition students from academic theory into advanced enterprise specializations",
+      "respondent_count": 116,
+      "total_respondents": 200
+    },
+    {
+      "skill": "Microservices & API Architecture",
+      "category": "Backend Architecture",
+      "description": "Decoupled microservice architectures and RESTful/GraphQL APIs",
+      "industry_demand_pct": 9.5,
+      "demand_ci": [
+        8.94,
+        10.09
+      ],
+      "student_skill_pct": 21.5,
+      "student_ci": [
+        16.37,
+        27.7
+      ],
+      "student_weighted_pct": 12.6,
+      "gap_pct": -12.0,
+      "gap_ci": [
+        -18.0,
+        -6.0
+      ],
+      "weighted_gap_pct": -3.1,
+      "priority_score": 14.75,
+      "status": "Balanced",
+      "recommendation": "Maintain curriculum alignment; shift from syntax to production-ready design",
+      "respondent_count": 43,
+      "total_respondents": 200
+    },
+    {
+      "skill": "JavaScript / TypeScript",
+      "category": "Frontend / Web",
+      "description": "Modern full-stack web and application standard",
+      "industry_demand_pct": 14.5,
+      "demand_ci": [
+        13.82,
+        15.2
+      ],
+      "student_skill_pct": 39.0,
+      "student_ci": [
+        32.51,
+        45.91
+      ],
+      "student_weighted_pct": 28.46,
+      "gap_pct": -24.5,
+      "gap_ci": [
+        -31.5,
+        -17.5
+      ],
+      "weighted_gap_pct": -13.96,
+      "priority_score": 12.25,
+      "status": "Student Surplus",
+      "recommendation": "Transition students from academic theory into advanced enterprise specializations",
+      "respondent_count": 78,
+      "total_respondents": 200
+    },
+    {
+      "skill": "Java",
+      "category": "Programming Languages",
+      "description": "Enterprise backend foundation & high-scale server platforms",
+      "industry_demand_pct": 12.13,
+      "demand_ci": [
+        11.5,
+        12.78
+      ],
+      "student_skill_pct": 54.0,
+      "student_ci": [
+        47.08,
+        60.77
+      ],
+      "student_weighted_pct": 38.7,
+      "gap_pct": -41.87,
+      "gap_ci": [
+        -49.37,
+        -34.87
+      ],
+      "weighted_gap_pct": -26.57,
+      "priority_score": 11.07,
+      "status": "Student Surplus",
+      "recommendation": "Transition students from academic theory into advanced enterprise specializations",
+      "respondent_count": 108,
+      "total_respondents": 200
+    },
+    {
+      "skill": "Modern Frameworks (React, Spring Boot, Node)",
+      "category": "Full-Stack Frameworks",
+      "description": "Production application frameworks for enterprise scale",
+      "industry_demand_pct": 11.2,
+      "demand_ci": [
+        10.6,
+        11.83
+      ],
+      "student_skill_pct": 26.5,
+      "student_ci": [
+        20.87,
+        33.02
+      ],
+      "student_weighted_pct": 19.36,
+      "gap_pct": -15.3,
+      "gap_ci": [
+        -21.8,
+        -9.3
+      ],
+      "weighted_gap_pct": -8.16,
+      "priority_score": 10.6,
+      "status": "Student Surplus",
+      "recommendation": "Transition students from academic theory into advanced enterprise specializations",
+      "respondent_count": 53,
+      "total_respondents": 200
+    },
+    {
+      "skill": "Automation & Testing Tools (Selenium, Playwright)",
+      "category": "Testing / QA",
+      "description": "Automated regression, E2E testing & software quality assurance",
+      "industry_demand_pct": 8.5,
+      "demand_ci": [
+        7.97,
+        9.06
+      ],
+      "student_skill_pct": 15.5,
+      "student_ci": [
+        11.14,
+        21.16
+      ],
+      "student_weighted_pct": 11.08,
+      "gap_pct": -7.0,
+      "gap_ci": [
+        -12.5,
+        -2.0
+      ],
+      "weighted_gap_pct": -2.58,
+      "priority_score": 9.25,
+      "status": "Balanced",
+      "recommendation": "Maintain curriculum alignment; shift from syntax to production-ready design",
+      "respondent_count": 31,
+      "total_respondents": 200
+    },
+    {
+      "skill": "Cybersecurity & Network Tools",
+      "category": "Cybersecurity",
+      "description": "Zero-trust architecture, pen-testing & network security compliance",
+      "industry_demand_pct": 8.2,
+      "demand_ci": [
+        7.68,
+        8.75
+      ],
+      "student_skill_pct": 14.0,
+      "student_ci": [
+        9.87,
+        19.49
+      ],
+      "student_weighted_pct": 10.26,
+      "gap_pct": -5.8,
+      "gap_ci": [
+        -10.8,
+        -0.8
+      ],
+      "weighted_gap_pct": -2.06,
+      "priority_score": 9.1,
+      "status": "Balanced",
+      "recommendation": "Maintain curriculum alignment; shift from syntax to production-ready design",
+      "respondent_count": 28,
+      "total_respondents": 200
+    },
+    {
+      "skill": "C / C++",
+      "category": "Systems Programming",
+      "description": "High-performance systems programming & embedded architectures",
+      "industry_demand_pct": 5.8,
+      "demand_ci": [
+        5.36,
+        6.28
+      ],
+      "student_skill_pct": 13.0,
+      "student_ci": [
+        9.03,
+        18.37
+      ],
+      "student_weighted_pct": 9.6,
+      "gap_pct": -7.2,
+      "gap_ci": [
+        -12.2,
+        -2.7
+      ],
+      "weighted_gap_pct": -3.8,
+      "priority_score": 7.9,
+      "status": "Balanced",
+      "recommendation": "Maintain curriculum alignment; shift from syntax to production-ready design",
+      "respondent_count": 26,
+      "total_respondents": 200
+    },
+    {
+      "skill": "Go / Rust",
+      "category": "Modern Systems",
+      "description": "High-concurrency backend services & memory-safe cloud tools",
+      "industry_demand_pct": 4.8,
+      "demand_ci": [
+        4.4,
+        5.24
+      ],
+      "student_skill_pct": 14.5,
+      "student_ci": [
+        10.29,
+        20.05
+      ],
+      "student_weighted_pct": 11.27,
+      "gap_pct": -9.7,
+      "gap_ci": [
+        -14.7,
+        -4.7
+      ],
+      "weighted_gap_pct": -6.47,
+      "priority_score": 7.4,
+      "status": "Balanced",
+      "recommendation": "Maintain curriculum alignment; shift from syntax to production-ready design",
+      "respondent_count": 29,
+      "total_respondents": 200
+    },
+    {
+      "skill": "C# / .NET",
+      "category": "Enterprise Platforms",
+      "description": "Microsoft enterprise ecosystem & cloud microservices",
+      "industry_demand_pct": 4.5,
+      "demand_ci": [
+        4.11,
+        4.92
+      ],
+      "student_skill_pct": 14.5,
+      "student_ci": [
+        10.29,
+        20.05
+      ],
+      "student_weighted_pct": 10.59,
+      "gap_pct": -10.0,
+      "gap_ci": [
+        -15.0,
+        -5.0
+      ],
+      "weighted_gap_pct": -6.09,
+      "priority_score": 7.25,
+      "status": "Balanced",
+      "recommendation": "Maintain curriculum alignment; shift from syntax to production-ready design",
+      "respondent_count": 29,
+      "total_respondents": 200
+    },
+    {
+      "skill": "PHP",
+      "category": "Web Development",
+      "description": "Legacy web application maintenance and content platforms",
+      "industry_demand_pct": 3.5,
+      "demand_ci": [
+        3.16,
+        3.88
+      ],
+      "student_skill_pct": 14.0,
+      "student_ci": [
+        9.87,
+        19.49
+      ],
+      "student_weighted_pct": 10.26,
+      "gap_pct": -10.5,
+      "gap_ci": [
+        -15.5,
+        -5.5
+      ],
+      "weighted_gap_pct": -6.76,
+      "priority_score": 6.75,
+      "status": "Balanced",
+      "recommendation": "Maintain curriculum alignment; shift from syntax to production-ready design",
+      "respondent_count": 28,
+      "total_respondents": 200
+    }
+  ]
+}

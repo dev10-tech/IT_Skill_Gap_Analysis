@@ -1,0 +1,1857 @@
+{
+  "timestamp_utc": "2026-09-16T02:59:37.747733+00:00",
+  "total_jobs": 10000,
+  "overview": {
+    "row_count": 10000,
+    "column_count": 8,
+    "columns": [
+      "ID",
+      "Query",
+      "Job Title",
+      "Description",
+      "description_raw",
+      "query_clean",
+      "job_title_clean",
+      "description_clean"
+    ]
+  },
+  "missing_values": {
+    "ID": {
+      "null_count": 0,
+      "empty_count": 0,
+      "total_missing": 0,
+      "missing_percentage": 0.0
+    },
+    "Query": {
+      "null_count": 0,
+      "empty_count": 0,
+      "total_missing": 0,
+      "missing_percentage": 0.0
+    },
+    "Job Title": {
+      "null_count": 0,
+      "empty_count": 0,
+      "total_missing": 0,
+      "missing_percentage": 0.0
+    },
+    "Description": {
+      "null_count": 0,
+      "empty_count": 0,
+      "total_missing": 0,
+      "missing_percentage": 0.0
+    },
+    "description_raw": {
+      "null_count": 0,
+      "empty_count": 0,
+      "total_missing": 0,
+      "missing_percentage": 0.0
+    },
+    "query_clean": {
+      "null_count": 0,
+      "empty_count": 0,
+      "total_missing": 0,
+      "missing_percentage": 0.0
+    },
+    "job_title_clean": {
+      "null_count": 0,
+      "empty_count": 0,
+      "total_missing": 0,
+      "missing_percentage": 0.0
+    },
+    "description_clean": {
+      "null_count": 0,
+      "empty_count": 0,
+      "total_missing": 0,
+      "missing_percentage": 0.0
+    }
+  },
+  "role_distribution": [
+    {
+      "role": "cloud architect",
+      "count": 540,
+      "percentage": 5.4
+    },
+    {
+      "role": "network architect",
+      "count": 511,
+      "percentage": 5.11
+    },
+    {
+      "role": "full stack developer",
+      "count": 400,
+      "percentage": 4.0
+    },
+    {
+      "role": "database administrator",
+      "count": 400,
+      "percentage": 4.0
+    },
+    {
+      "role": "data scientist",
+      "count": 400,
+      "percentage": 4.0
+    },
+    {
+      "role": "technology integration",
+      "count": 399,
+      "percentage": 3.99
+    },
+    {
+      "role": "data architect",
+      "count": 399,
+      "percentage": 3.99
+    },
+    {
+      "role": "data and analytics manager",
+      "count": 399,
+      "percentage": 3.99
+    },
+    {
+      "role": "it systems administrator",
+      "count": 399,
+      "percentage": 3.99
+    },
+    {
+      "role": "it consultant",
+      "count": 398,
+      "percentage": 3.98
+    },
+    {
+      "role": "data analyst",
+      "count": 397,
+      "percentage": 3.97
+    },
+    {
+      "role": "business analyst",
+      "count": 396,
+      "percentage": 3.96
+    },
+    {
+      "role": "cloud services developer",
+      "count": 395,
+      "percentage": 3.95
+    },
+    {
+      "role": "information security analyst",
+      "count": 395,
+      "percentage": 3.95
+    },
+    {
+      "role": "data quality manager",
+      "count": 394,
+      "percentage": 3.94
+    },
+    {
+      "role": "technical operations",
+      "count": 394,
+      "percentage": 3.94
+    },
+    {
+      "role": "machine learning",
+      "count": 392,
+      "percentage": 3.92
+    },
+    {
+      "role": "statistics",
+      "count": 390,
+      "percentage": 3.9
+    },
+    {
+      "role": "data engineer",
+      "count": 385,
+      "percentage": 3.85
+    },
+    {
+      "role": "data warehousing",
+      "count": 385,
+      "percentage": 3.85
+    },
+    {
+      "role": "artificial intelligence",
+      "count": 382,
+      "percentage": 3.82
+    },
+    {
+      "role": "deep learning",
+      "count": 381,
+      "percentage": 3.81
+    },
+    {
+      "role": "data visualization expert",
+      "count": 377,
+      "percentage": 3.77
+    },
+    {
+      "role": "business intelligence analyst",
+      "count": 372,
+      "percentage": 3.72
+    },
+    {
+      "role": "big data engineer",
+      "count": 320,
+      "percentage": 3.2
+    }
+  ],
+  "top_job_titles": [
+    {
+      "job_title": "Data Scientist",
+      "count": 153,
+      "percentage": 1.53
+    },
+    {
+      "job_title": "Data Engineer",
+      "count": 145,
+      "percentage": 1.45
+    },
+    {
+      "job_title": "Data Analyst",
+      "count": 109,
+      "percentage": 1.09
+    },
+    {
+      "job_title": "Business Analyst",
+      "count": 107,
+      "percentage": 1.07
+    },
+    {
+      "job_title": "Systems Administrator",
+      "count": 65,
+      "percentage": 0.65
+    },
+    {
+      "job_title": "Business Intelligence Analyst",
+      "count": 60,
+      "percentage": 0.6
+    },
+    {
+      "job_title": "Full Stack Developer",
+      "count": 57,
+      "percentage": 0.57
+    },
+    {
+      "job_title": "Database Administrator",
+      "count": 38,
+      "percentage": 0.38
+    },
+    {
+      "job_title": "Information Security Analyst",
+      "count": 38,
+      "percentage": 0.38
+    },
+    {
+      "job_title": "Machine Learning Engineer",
+      "count": 37,
+      "percentage": 0.37
+    },
+    {
+      "job_title": "Data Architect",
+      "count": 30,
+      "percentage": 0.3
+    },
+    {
+      "job_title": "Retail Sales Consultant",
+      "count": 27,
+      "percentage": 0.27
+    },
+    {
+      "job_title": "Solutions Architect",
+      "count": 24,
+      "percentage": 0.24
+    },
+    {
+      "job_title": "Full Stack Software Engineer",
+      "count": 24,
+      "percentage": 0.24
+    },
+    {
+      "job_title": "Big Data Engineer",
+      "count": 23,
+      "percentage": 0.23
+    },
+    {
+      "job_title": "IT Systems Administrator",
+      "count": 22,
+      "percentage": 0.22
+    },
+    {
+      "job_title": "Full Stack Engineer",
+      "count": 22,
+      "percentage": 0.22
+    },
+    {
+      "job_title": "Senior Data Engineer",
+      "count": 22,
+      "percentage": 0.22
+    },
+    {
+      "job_title": "Architect",
+      "count": 22,
+      "percentage": 0.22
+    },
+    {
+      "job_title": "Senior Data Scientist",
+      "count": 21,
+      "percentage": 0.21
+    },
+    {
+      "job_title": "Software Developer",
+      "count": 21,
+      "percentage": 0.21
+    },
+    {
+      "job_title": "Cloud Architect",
+      "count": 20,
+      "percentage": 0.2
+    },
+    {
+      "job_title": "Senior Data Analyst",
+      "count": 19,
+      "percentage": 0.19
+    },
+    {
+      "job_title": "Full Stack Web Developer",
+      "count": 19,
+      "percentage": 0.19
+    },
+    {
+      "job_title": "Network Engineer",
+      "count": 19,
+      "percentage": 0.19
+    }
+  ],
+  "skills_analysis": {
+    "total_skill_occurrences": 49807,
+    "unique_skills_extracted": 112,
+    "average_skills_per_job": 3.33,
+    "jobs_with_at_least_one_skill": 6805,
+    "jobs_with_at_least_one_skill_pct": 68.05,
+    "top_skills": [
+      {
+        "skill": "SQL",
+        "category": "Databases",
+        "postings_count": 2364,
+        "postings_percentage": 23.64,
+        "total_mentions": 3601
+      },
+      {
+        "skill": "Python",
+        "category": "Programming Languages",
+        "postings_count": 1982,
+        "postings_percentage": 19.82,
+        "total_mentions": 2453
+      },
+      {
+        "skill": "Statistics",
+        "category": "Data Science",
+        "postings_count": 1408,
+        "postings_percentage": 14.08,
+        "total_mentions": 1855
+      },
+      {
+        "skill": "Machine Learning",
+        "category": "AI/ML",
+        "postings_count": 1331,
+        "postings_percentage": 13.31,
+        "total_mentions": 3502
+      },
+      {
+        "skill": "R",
+        "category": "Programming Languages",
+        "postings_count": 1221,
+        "postings_percentage": 12.21,
+        "total_mentions": 1673
+      },
+      {
+        "skill": "Java",
+        "category": "Programming Languages",
+        "postings_count": 1213,
+        "postings_percentage": 12.13,
+        "total_mentions": 1604
+      },
+      {
+        "skill": "AWS",
+        "category": "Cloud",
+        "postings_count": 953,
+        "postings_percentage": 9.53,
+        "total_mentions": 1627
+      },
+      {
+        "skill": "Tableau",
+        "category": "Data Science",
+        "postings_count": 913,
+        "postings_percentage": 9.13,
+        "total_mentions": 1275
+      },
+      {
+        "skill": "Windows",
+        "category": "Operating Systems",
+        "postings_count": 913,
+        "postings_percentage": 9.13,
+        "total_mentions": 1557
+      },
+      {
+        "skill": "Linux",
+        "category": "Operating Systems",
+        "postings_count": 872,
+        "postings_percentage": 8.72,
+        "total_mentions": 1254
+      },
+      {
+        "skill": "JavaScript",
+        "category": "Programming Languages",
+        "postings_count": 784,
+        "postings_percentage": 7.84,
+        "total_mentions": 1217
+      },
+      {
+        "skill": "Hadoop",
+        "category": "Data Engineering",
+        "postings_count": 767,
+        "postings_percentage": 7.67,
+        "total_mentions": 1165
+      },
+      {
+        "skill": "Data Warehousing",
+        "category": "Data Engineering",
+        "postings_count": 727,
+        "postings_percentage": 7.27,
+        "total_mentions": 1510
+      },
+      {
+        "skill": "Oracle",
+        "category": "Databases",
+        "postings_count": 713,
+        "postings_percentage": 7.13,
+        "total_mentions": 1400
+      },
+      {
+        "skill": "Apache Spark",
+        "category": "Data Engineering",
+        "postings_count": 689,
+        "postings_percentage": 6.89,
+        "total_mentions": 960
+      },
+      {
+        "skill": "ETL",
+        "category": "Data Engineering",
+        "postings_count": 684,
+        "postings_percentage": 6.84,
+        "total_mentions": 1198
+      },
+      {
+        "skill": "Microsoft Azure",
+        "category": "Cloud",
+        "postings_count": 637,
+        "postings_percentage": 6.37,
+        "total_mentions": 1238
+      },
+      {
+        "skill": "SQL Server",
+        "category": "Databases",
+        "postings_count": 618,
+        "postings_percentage": 6.18,
+        "total_mentions": 1065
+      },
+      {
+        "skill": "Data Visualization",
+        "category": "Data Science",
+        "postings_count": 602,
+        "postings_percentage": 6.02,
+        "total_mentions": 785
+      },
+      {
+        "skill": "HTML",
+        "category": "Frontend",
+        "postings_count": 554,
+        "postings_percentage": 5.54,
+        "total_mentions": 686
+      },
+      {
+        "skill": "C++",
+        "category": "Programming Languages",
+        "postings_count": 514,
+        "postings_percentage": 5.14,
+        "total_mentions": 570
+      },
+      {
+        "skill": "C",
+        "category": "Programming Languages",
+        "postings_count": 456,
+        "postings_percentage": 4.56,
+        "total_mentions": 565
+      },
+      {
+        "skill": "Apache Hive",
+        "category": "Big Data",
+        "postings_count": 420,
+        "postings_percentage": 4.2,
+        "total_mentions": 502
+      },
+      {
+        "skill": "Information Security",
+        "category": "Cybersecurity",
+        "postings_count": 403,
+        "postings_percentage": 4.03,
+        "total_mentions": 1338
+      },
+      {
+        "skill": "CSS",
+        "category": "Frontend",
+        "postings_count": 382,
+        "postings_percentage": 3.82,
+        "total_mentions": 482
+      },
+      {
+        "skill": "Scala",
+        "category": "Programming Languages",
+        "postings_count": 381,
+        "postings_percentage": 3.81,
+        "total_mentions": 442
+      },
+      {
+        "skill": "Git",
+        "category": "Version Control",
+        "postings_count": 372,
+        "postings_percentage": 3.72,
+        "total_mentions": 395
+      },
+      {
+        "skill": "CI/CD",
+        "category": "DevOps",
+        "postings_count": 371,
+        "postings_percentage": 3.71,
+        "total_mentions": 523
+      },
+      {
+        "skill": "MySQL",
+        "category": "Databases",
+        "postings_count": 361,
+        "postings_percentage": 3.61,
+        "total_mentions": 456
+      },
+      {
+        "skill": "Deep Learning",
+        "category": "AI/ML",
+        "postings_count": 346,
+        "postings_percentage": 3.46,
+        "total_mentions": 754
+      },
+      {
+        "skill": "React",
+        "category": "Frontend",
+        "postings_count": 325,
+        "postings_percentage": 3.25,
+        "total_mentions": 425
+      },
+      {
+        "skill": "Google Cloud",
+        "category": "Cloud",
+        "postings_count": 320,
+        "postings_percentage": 3.2,
+        "total_mentions": 896
+      },
+      {
+        "skill": "Cybersecurity",
+        "category": "Cybersecurity",
+        "postings_count": 310,
+        "postings_percentage": 3.1,
+        "total_mentions": 604
+      },
+      {
+        "skill": "Linux Shell",
+        "category": "Tools/Platforms",
+        "postings_count": 271,
+        "postings_percentage": 2.71,
+        "total_mentions": 297
+      },
+      {
+        "skill": "Kafka",
+        "category": "Data Engineering",
+        "postings_count": 264,
+        "postings_percentage": 2.64,
+        "total_mentions": 326
+      },
+      {
+        "skill": "Power BI",
+        "category": "Data Science",
+        "postings_count": 264,
+        "postings_percentage": 2.64,
+        "total_mentions": 358
+      },
+      {
+        "skill": "Natural Language Processing",
+        "category": "AI/ML",
+        "postings_count": 257,
+        "postings_percentage": 2.57,
+        "total_mentions": 420
+      },
+      {
+        "skill": "Node.js",
+        "category": "Backend",
+        "postings_count": 244,
+        "postings_percentage": 2.44,
+        "total_mentions": 301
+      },
+      {
+        "skill": "Docker",
+        "category": "DevOps",
+        "postings_count": 243,
+        "postings_percentage": 2.43,
+        "total_mentions": 276
+      },
+      {
+        "skill": "Web Services",
+        "category": "Web",
+        "postings_count": 238,
+        "postings_percentage": 2.38,
+        "total_mentions": 283
+      },
+      {
+        "skill": "PHP",
+        "category": "Programming Languages",
+        "postings_count": 237,
+        "postings_percentage": 2.37,
+        "total_mentions": 311
+      },
+      {
+        "skill": "TensorFlow",
+        "category": "AI/ML",
+        "postings_count": 237,
+        "postings_percentage": 2.37,
+        "total_mentions": 250
+      },
+      {
+        "skill": "PostgreSQL",
+        "category": "Databases",
+        "postings_count": 231,
+        "postings_percentage": 2.31,
+        "total_mentions": 281
+      },
+      {
+        "skill": "MongoDB",
+        "category": "Databases",
+        "postings_count": 225,
+        "postings_percentage": 2.25,
+        "total_mentions": 284
+      },
+      {
+        "skill": ".NET",
+        "category": "Backend",
+        "postings_count": 223,
+        "postings_percentage": 2.23,
+        "total_mentions": 317
+      },
+      {
+        "skill": "Ruby",
+        "category": "Programming Languages",
+        "postings_count": 216,
+        "postings_percentage": 2.16,
+        "total_mentions": 239
+      },
+      {
+        "skill": "PowerShell",
+        "category": "Tools/Platforms",
+        "postings_count": 209,
+        "postings_percentage": 2.09,
+        "total_mentions": 246
+      },
+      {
+        "skill": "XML",
+        "category": "Web",
+        "postings_count": 206,
+        "postings_percentage": 2.06,
+        "total_mentions": 246
+      },
+      {
+        "skill": "Go",
+        "category": "Programming Languages",
+        "postings_count": 202,
+        "postings_percentage": 2.02,
+        "total_mentions": 243
+      },
+      {
+        "skill": "Angular",
+        "category": "Frontend",
+        "postings_count": 194,
+        "postings_percentage": 1.94,
+        "total_mentions": 255
+      }
+    ],
+    "category_distribution": [
+      {
+        "category": "Programming Languages",
+        "mentions": 9446,
+        "percentage": 18.97
+      },
+      {
+        "category": "Databases",
+        "mentions": 7608,
+        "percentage": 15.27
+      },
+      {
+        "category": "AI/ML",
+        "mentions": 5393,
+        "percentage": 10.83
+      },
+      {
+        "category": "Data Engineering",
+        "mentions": 5374,
+        "percentage": 10.79
+      },
+      {
+        "category": "Data Science",
+        "mentions": 4305,
+        "percentage": 8.64
+      },
+      {
+        "category": "Cloud",
+        "mentions": 4075,
+        "percentage": 8.18
+      },
+      {
+        "category": "Operating Systems",
+        "mentions": 2906,
+        "percentage": 5.83
+      },
+      {
+        "category": "Cybersecurity",
+        "mentions": 2178,
+        "percentage": 4.37
+      },
+      {
+        "category": "Frontend",
+        "mentions": 2148,
+        "percentage": 4.31
+      },
+      {
+        "category": "DevOps",
+        "mentions": 1356,
+        "percentage": 2.72
+      },
+      {
+        "category": "Backend",
+        "mentions": 1282,
+        "percentage": 2.57
+      },
+      {
+        "category": "Web",
+        "mentions": 867,
+        "percentage": 1.74
+      },
+      {
+        "category": "Big Data",
+        "mentions": 845,
+        "percentage": 1.7
+      },
+      {
+        "category": "Tools/Platforms",
+        "mentions": 814,
+        "percentage": 1.63
+      },
+      {
+        "category": "Version Control",
+        "mentions": 633,
+        "percentage": 1.27
+      },
+      {
+        "category": "Mobile",
+        "mentions": 477,
+        "percentage": 0.96
+      },
+      {
+        "category": "Testing/QA",
+        "mentions": 100,
+        "percentage": 0.2
+      }
+    ],
+    "role_top_skills": {
+      "data scientist": [
+        {
+          "skill": "Python",
+          "postings_count": 276
+        },
+        {
+          "skill": "R",
+          "postings_count": 248
+        },
+        {
+          "skill": "Machine Learning",
+          "postings_count": 240
+        },
+        {
+          "skill": "Statistics",
+          "postings_count": 240
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 198
+        },
+        {
+          "skill": "Hadoop",
+          "postings_count": 114
+        },
+        {
+          "skill": "Apache Spark",
+          "postings_count": 97
+        },
+        {
+          "skill": "Java",
+          "postings_count": 81
+        },
+        {
+          "skill": "Tableau",
+          "postings_count": 78
+        },
+        {
+          "skill": "Data Visualization",
+          "postings_count": 63
+        }
+      ],
+      "data analyst": [
+        {
+          "skill": "SQL",
+          "postings_count": 180
+        },
+        {
+          "skill": "Statistics",
+          "postings_count": 111
+        },
+        {
+          "skill": "R",
+          "postings_count": 90
+        },
+        {
+          "skill": "Tableau",
+          "postings_count": 84
+        },
+        {
+          "skill": "Python",
+          "postings_count": 81
+        },
+        {
+          "skill": "Data Visualization",
+          "postings_count": 38
+        },
+        {
+          "skill": "Machine Learning",
+          "postings_count": 29
+        },
+        {
+          "skill": "Data Warehousing",
+          "postings_count": 29
+        },
+        {
+          "skill": "ETL",
+          "postings_count": 29
+        },
+        {
+          "skill": "Power BI",
+          "postings_count": 17
+        }
+      ],
+      "data architect": [
+        {
+          "skill": "SQL",
+          "postings_count": 144
+        },
+        {
+          "skill": "Python",
+          "postings_count": 101
+        },
+        {
+          "skill": "Data Warehousing",
+          "postings_count": 100
+        },
+        {
+          "skill": "Hadoop",
+          "postings_count": 99
+        },
+        {
+          "skill": "ETL",
+          "postings_count": 94
+        },
+        {
+          "skill": "Apache Spark",
+          "postings_count": 89
+        },
+        {
+          "skill": "Java",
+          "postings_count": 78
+        },
+        {
+          "skill": "Oracle",
+          "postings_count": 73
+        },
+        {
+          "skill": "AWS",
+          "postings_count": 61
+        },
+        {
+          "skill": "Tableau",
+          "postings_count": 56
+        }
+      ],
+      "data engineer": [
+        {
+          "skill": "SQL",
+          "postings_count": 161
+        },
+        {
+          "skill": "Python",
+          "postings_count": 150
+        },
+        {
+          "skill": "Java",
+          "postings_count": 97
+        },
+        {
+          "skill": "ETL",
+          "postings_count": 93
+        },
+        {
+          "skill": "Apache Spark",
+          "postings_count": 90
+        },
+        {
+          "skill": "Hadoop",
+          "postings_count": 75
+        },
+        {
+          "skill": "AWS",
+          "postings_count": 68
+        },
+        {
+          "skill": "R",
+          "postings_count": 62
+        },
+        {
+          "skill": "Scala",
+          "postings_count": 60
+        },
+        {
+          "skill": "Data Warehousing",
+          "postings_count": 59
+        }
+      ],
+      "statistics": [
+        {
+          "skill": "Statistics",
+          "postings_count": 342
+        },
+        {
+          "skill": "R",
+          "postings_count": 33
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 23
+        },
+        {
+          "skill": "Windows",
+          "postings_count": 16
+        },
+        {
+          "skill": "Python",
+          "postings_count": 14
+        },
+        {
+          "skill": "Machine Learning",
+          "postings_count": 9
+        },
+        {
+          "skill": "Tableau",
+          "postings_count": 7
+        },
+        {
+          "skill": "C++",
+          "postings_count": 6
+        },
+        {
+          "skill": "HTML",
+          "postings_count": 5
+        },
+        {
+          "skill": "Java",
+          "postings_count": 4
+        }
+      ],
+      "database administrator": [
+        {
+          "skill": "SQL",
+          "postings_count": 162
+        },
+        {
+          "skill": "SQL Server",
+          "postings_count": 117
+        },
+        {
+          "skill": "Oracle",
+          "postings_count": 98
+        },
+        {
+          "skill": "Linux",
+          "postings_count": 67
+        },
+        {
+          "skill": "Windows",
+          "postings_count": 63
+        },
+        {
+          "skill": "MySQL",
+          "postings_count": 47
+        },
+        {
+          "skill": "ETL",
+          "postings_count": 35
+        },
+        {
+          "skill": "Data Warehousing",
+          "postings_count": 32
+        },
+        {
+          "skill": "AWS",
+          "postings_count": 31
+        },
+        {
+          "skill": "PowerShell",
+          "postings_count": 27
+        }
+      ],
+      "business analyst": [
+        {
+          "skill": "SQL",
+          "postings_count": 73
+        },
+        {
+          "skill": "Tableau",
+          "postings_count": 33
+        },
+        {
+          "skill": "Statistics",
+          "postings_count": 23
+        },
+        {
+          "skill": "Power BI",
+          "postings_count": 17
+        },
+        {
+          "skill": "Oracle",
+          "postings_count": 15
+        },
+        {
+          "skill": "R",
+          "postings_count": 14
+        },
+        {
+          "skill": "Data Visualization",
+          "postings_count": 13
+        },
+        {
+          "skill": "SQL Server",
+          "postings_count": 13
+        },
+        {
+          "skill": "Python",
+          "postings_count": 13
+        },
+        {
+          "skill": "Data Warehousing",
+          "postings_count": 12
+        }
+      ],
+      "data and analytics manager": [
+        {
+          "skill": "SQL",
+          "postings_count": 172
+        },
+        {
+          "skill": "Tableau",
+          "postings_count": 108
+        },
+        {
+          "skill": "Statistics",
+          "postings_count": 103
+        },
+        {
+          "skill": "R",
+          "postings_count": 100
+        },
+        {
+          "skill": "Python",
+          "postings_count": 81
+        },
+        {
+          "skill": "Data Visualization",
+          "postings_count": 60
+        },
+        {
+          "skill": "Hadoop",
+          "postings_count": 46
+        },
+        {
+          "skill": "Data Warehousing",
+          "postings_count": 45
+        },
+        {
+          "skill": "Machine Learning",
+          "postings_count": 41
+        },
+        {
+          "skill": "Apache Hive",
+          "postings_count": 32
+        }
+      ],
+      "machine learning": [
+        {
+          "skill": "Machine Learning",
+          "postings_count": 379
+        },
+        {
+          "skill": "Python",
+          "postings_count": 193
+        },
+        {
+          "skill": "Statistics",
+          "postings_count": 110
+        },
+        {
+          "skill": "C++",
+          "postings_count": 104
+        },
+        {
+          "skill": "R",
+          "postings_count": 104
+        },
+        {
+          "skill": "Deep Learning",
+          "postings_count": 101
+        },
+        {
+          "skill": "Java",
+          "postings_count": 98
+        },
+        {
+          "skill": "TensorFlow",
+          "postings_count": 89
+        },
+        {
+          "skill": "Natural Language Processing",
+          "postings_count": 83
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 69
+        }
+      ],
+      "artificial intelligence": [
+        {
+          "skill": "Machine Learning",
+          "postings_count": 155
+        },
+        {
+          "skill": "Python",
+          "postings_count": 91
+        },
+        {
+          "skill": "R",
+          "postings_count": 62
+        },
+        {
+          "skill": "Deep Learning",
+          "postings_count": 55
+        },
+        {
+          "skill": "Java",
+          "postings_count": 50
+        },
+        {
+          "skill": "Natural Language Processing",
+          "postings_count": 49
+        },
+        {
+          "skill": "C++",
+          "postings_count": 49
+        },
+        {
+          "skill": "Computer Vision",
+          "postings_count": 42
+        },
+        {
+          "skill": "Statistics",
+          "postings_count": 42
+        },
+        {
+          "skill": "Cybersecurity",
+          "postings_count": 33
+        }
+      ],
+      "deep learning": [
+        {
+          "skill": "Deep Learning",
+          "postings_count": 69
+        },
+        {
+          "skill": "Machine Learning",
+          "postings_count": 51
+        },
+        {
+          "skill": "Python",
+          "postings_count": 50
+        },
+        {
+          "skill": "C++",
+          "postings_count": 41
+        },
+        {
+          "skill": "TensorFlow",
+          "postings_count": 31
+        },
+        {
+          "skill": "Computer Vision",
+          "postings_count": 28
+        },
+        {
+          "skill": "C",
+          "postings_count": 20
+        },
+        {
+          "skill": "Natural Language Processing",
+          "postings_count": 19
+        },
+        {
+          "skill": "Statistics",
+          "postings_count": 19
+        },
+        {
+          "skill": "Windows",
+          "postings_count": 18
+        }
+      ],
+      "business intelligence analyst": [
+        {
+          "skill": "SQL",
+          "postings_count": 192
+        },
+        {
+          "skill": "Tableau",
+          "postings_count": 152
+        },
+        {
+          "skill": "Data Warehousing",
+          "postings_count": 92
+        },
+        {
+          "skill": "Statistics",
+          "postings_count": 88
+        },
+        {
+          "skill": "Python",
+          "postings_count": 66
+        },
+        {
+          "skill": "R",
+          "postings_count": 66
+        },
+        {
+          "skill": "ETL",
+          "postings_count": 65
+        },
+        {
+          "skill": "Oracle",
+          "postings_count": 57
+        },
+        {
+          "skill": "Data Visualization",
+          "postings_count": 54
+        },
+        {
+          "skill": "Power BI",
+          "postings_count": 54
+        }
+      ],
+      "data visualization expert": [
+        {
+          "skill": "Data Visualization",
+          "postings_count": 219
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 218
+        },
+        {
+          "skill": "Tableau",
+          "postings_count": 167
+        },
+        {
+          "skill": "Python",
+          "postings_count": 161
+        },
+        {
+          "skill": "R",
+          "postings_count": 155
+        },
+        {
+          "skill": "Statistics",
+          "postings_count": 138
+        },
+        {
+          "skill": "Machine Learning",
+          "postings_count": 84
+        },
+        {
+          "skill": "Hadoop",
+          "postings_count": 67
+        },
+        {
+          "skill": "Java",
+          "postings_count": 54
+        },
+        {
+          "skill": "Apache Spark",
+          "postings_count": 53
+        }
+      ],
+      "data quality manager": [
+        {
+          "skill": "R",
+          "postings_count": 23
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 22
+        },
+        {
+          "skill": "Oracle",
+          "postings_count": 18
+        },
+        {
+          "skill": "Statistics",
+          "postings_count": 17
+        },
+        {
+          "skill": "Tableau",
+          "postings_count": 11
+        },
+        {
+          "skill": "Windows",
+          "postings_count": 11
+        },
+        {
+          "skill": "Python",
+          "postings_count": 9
+        },
+        {
+          "skill": "ETL",
+          "postings_count": 9
+        },
+        {
+          "skill": "Data Visualization",
+          "postings_count": 9
+        },
+        {
+          "skill": "Data Warehousing",
+          "postings_count": 8
+        }
+      ],
+      "big data engineer": [
+        {
+          "skill": "Python",
+          "postings_count": 169
+        },
+        {
+          "skill": "Apache Spark",
+          "postings_count": 151
+        },
+        {
+          "skill": "Hadoop",
+          "postings_count": 150
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 150
+        },
+        {
+          "skill": "Java",
+          "postings_count": 141
+        },
+        {
+          "skill": "Apache Hive",
+          "postings_count": 102
+        },
+        {
+          "skill": "AWS",
+          "postings_count": 94
+        },
+        {
+          "skill": "ETL",
+          "postings_count": 87
+        },
+        {
+          "skill": "Linux",
+          "postings_count": 84
+        },
+        {
+          "skill": "Scala",
+          "postings_count": 82
+        }
+      ],
+      "data warehousing": [
+        {
+          "skill": "Data Warehousing",
+          "postings_count": 169
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 121
+        },
+        {
+          "skill": "ETL",
+          "postings_count": 81
+        },
+        {
+          "skill": "Oracle",
+          "postings_count": 58
+        },
+        {
+          "skill": "Tableau",
+          "postings_count": 52
+        },
+        {
+          "skill": "Python",
+          "postings_count": 47
+        },
+        {
+          "skill": "R",
+          "postings_count": 41
+        },
+        {
+          "skill": "Hadoop",
+          "postings_count": 36
+        },
+        {
+          "skill": "SQL Server",
+          "postings_count": 34
+        },
+        {
+          "skill": "Statistics",
+          "postings_count": 29
+        }
+      ],
+      "technology integration": [
+        {
+          "skill": "SQL",
+          "postings_count": 45
+        },
+        {
+          "skill": "Windows",
+          "postings_count": 38
+        },
+        {
+          "skill": "Java",
+          "postings_count": 31
+        },
+        {
+          "skill": "XML",
+          "postings_count": 29
+        },
+        {
+          "skill": "Oracle",
+          "postings_count": 28
+        },
+        {
+          "skill": "R",
+          "postings_count": 23
+        },
+        {
+          "skill": "Python",
+          "postings_count": 20
+        },
+        {
+          "skill": "Web Services",
+          "postings_count": 19
+        },
+        {
+          "skill": "SQL Server",
+          "postings_count": 18
+        },
+        {
+          "skill": "Linux",
+          "postings_count": 17
+        }
+      ],
+      "it consultant": [
+        {
+          "skill": "Spring",
+          "postings_count": 20
+        },
+        {
+          "skill": "Windows",
+          "postings_count": 19
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 12
+        },
+        {
+          "skill": "Cybersecurity",
+          "postings_count": 9
+        },
+        {
+          "skill": "R",
+          "postings_count": 6
+        },
+        {
+          "skill": "Linux",
+          "postings_count": 6
+        },
+        {
+          "skill": "Information Security",
+          "postings_count": 4
+        },
+        {
+          "skill": "JavaScript",
+          "postings_count": 4
+        },
+        {
+          "skill": "HTML",
+          "postings_count": 3
+        },
+        {
+          "skill": "Oracle",
+          "postings_count": 3
+        }
+      ],
+      "it systems administrator": [
+        {
+          "skill": "Windows",
+          "postings_count": 232
+        },
+        {
+          "skill": "Linux",
+          "postings_count": 134
+        },
+        {
+          "skill": "PowerShell",
+          "postings_count": 84
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 49
+        },
+        {
+          "skill": "Python",
+          "postings_count": 43
+        },
+        {
+          "skill": "AWS",
+          "postings_count": 42
+        },
+        {
+          "skill": "Linux Shell",
+          "postings_count": 39
+        },
+        {
+          "skill": "Microsoft Azure",
+          "postings_count": 37
+        },
+        {
+          "skill": "SQL Server",
+          "postings_count": 37
+        },
+        {
+          "skill": "macOS",
+          "postings_count": 29
+        }
+      ],
+      "cloud architect": [
+        {
+          "skill": "AWS",
+          "postings_count": 187
+        },
+        {
+          "skill": "Microsoft Azure",
+          "postings_count": 181
+        },
+        {
+          "skill": "Java",
+          "postings_count": 110
+        },
+        {
+          "skill": "Python",
+          "postings_count": 99
+        },
+        {
+          "skill": "CI/CD",
+          "postings_count": 97
+        },
+        {
+          "skill": "Google Cloud",
+          "postings_count": 96
+        },
+        {
+          "skill": "Windows",
+          "postings_count": 84
+        },
+        {
+          "skill": "Linux",
+          "postings_count": 84
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 76
+        },
+        {
+          "skill": "Oracle",
+          "postings_count": 62
+        }
+      ],
+      "technical operations": [
+        {
+          "skill": "Windows",
+          "postings_count": 31
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 14
+        },
+        {
+          "skill": "HTML",
+          "postings_count": 13
+        },
+        {
+          "skill": "Linux",
+          "postings_count": 13
+        },
+        {
+          "skill": "R",
+          "postings_count": 11
+        },
+        {
+          "skill": "JavaScript",
+          "postings_count": 8
+        },
+        {
+          "skill": "Android",
+          "postings_count": 8
+        },
+        {
+          "skill": "iOS",
+          "postings_count": 6
+        },
+        {
+          "skill": "XML",
+          "postings_count": 6
+        },
+        {
+          "skill": "Statistics",
+          "postings_count": 5
+        }
+      ],
+      "cloud services developer": [
+        {
+          "skill": "JavaScript",
+          "postings_count": 153
+        },
+        {
+          "skill": "Java",
+          "postings_count": 152
+        },
+        {
+          "skill": "Python",
+          "postings_count": 102
+        },
+        {
+          "skill": "HTML",
+          "postings_count": 100
+        },
+        {
+          "skill": "AWS",
+          "postings_count": 91
+        },
+        {
+          "skill": "CSS",
+          "postings_count": 85
+        },
+        {
+          "skill": "Google Cloud",
+          "postings_count": 72
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 71
+        },
+        {
+          "skill": "Linux",
+          "postings_count": 69
+        },
+        {
+          "skill": "Microsoft Azure",
+          "postings_count": 68
+        }
+      ],
+      "full stack developer": [
+        {
+          "skill": "JavaScript",
+          "postings_count": 290
+        },
+        {
+          "skill": "HTML",
+          "postings_count": 206
+        },
+        {
+          "skill": "CSS",
+          "postings_count": 197
+        },
+        {
+          "skill": "React",
+          "postings_count": 179
+        },
+        {
+          "skill": "Java",
+          "postings_count": 146
+        },
+        {
+          "skill": "Angular",
+          "postings_count": 118
+        },
+        {
+          "skill": "Git",
+          "postings_count": 104
+        },
+        {
+          "skill": "Node.js",
+          "postings_count": 103
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 101
+        },
+        {
+          "skill": "AWS",
+          "postings_count": 98
+        }
+      ],
+      "information security analyst": [
+        {
+          "skill": "Information Security",
+          "postings_count": 212
+        },
+        {
+          "skill": "Windows",
+          "postings_count": 115
+        },
+        {
+          "skill": "Cybersecurity",
+          "postings_count": 90
+        },
+        {
+          "skill": "SIEM",
+          "postings_count": 65
+        },
+        {
+          "skill": "Linux",
+          "postings_count": 61
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 39
+        },
+        {
+          "skill": "Python",
+          "postings_count": 37
+        },
+        {
+          "skill": "Penetration Testing",
+          "postings_count": 31
+        },
+        {
+          "skill": "AWS",
+          "postings_count": 17
+        },
+        {
+          "skill": "Java",
+          "postings_count": 17
+        }
+      ],
+      "network architect": [
+        {
+          "skill": "Windows",
+          "postings_count": 84
+        },
+        {
+          "skill": "Linux",
+          "postings_count": 61
+        },
+        {
+          "skill": "Python",
+          "postings_count": 55
+        },
+        {
+          "skill": "AWS",
+          "postings_count": 51
+        },
+        {
+          "skill": "Java",
+          "postings_count": 50
+        },
+        {
+          "skill": "iOS",
+          "postings_count": 42
+        },
+        {
+          "skill": "Microsoft Azure",
+          "postings_count": 41
+        },
+        {
+          "skill": "Information Security",
+          "postings_count": 38
+        },
+        {
+          "skill": "SQL",
+          "postings_count": 35
+        },
+        {
+          "skill": "Cybersecurity",
+          "postings_count": 32
+        }
+      ]
+    }
+  },
+  "unavailable_variables": [
+    {
+      "field_name": "Location",
+      "status": "unavailable",
+      "description": "Geographic location of postings is absent from the baseline Kaggle dataset.",
+      "available_count": 0,
+      "coverage_percentage": 0.0
+    },
+    {
+      "field_name": "Company",
+      "status": "unavailable",
+      "description": "Hiring company name is absent from the baseline Kaggle dataset.",
+      "available_count": 0,
+      "coverage_percentage": 0.0
+    },
+    {
+      "field_name": "Salary",
+      "status": "unavailable",
+      "description": "Compensation and salary ranges are absent from the baseline Kaggle dataset.",
+      "available_count": 0,
+      "coverage_percentage": 0.0
+    },
+    {
+      "field_name": "Experience",
+      "status": "unavailable",
+      "description": "Structured years of experience field is absent from the baseline Kaggle dataset.",
+      "available_count": 0,
+      "coverage_percentage": 0.0
+    },
+    {
+      "field_name": "Posting Date",
+      "status": "unavailable",
+      "description": "Per-posting publication timestamp is absent (baseline was a snapshot extracted Feb 2019).",
+      "available_count": 0,
+      "coverage_percentage": 0.0
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+id,analysis_run_id,skill_name,category,job_count,demand_percentage,rank
+673,7,SQL,Databases,2364,23.64,1
+674,7,Python,Programming Languages,1982,19.82,2
+675,7,Statistics,Data Science,1408,14.08,3
+676,7,Machine Learning,AI/ML,1331,13.31,4
+677,7,R,Programming Languages,1221,12.21,5
+678,7,Java,Programming Languages,1213,12.13,6
+679,7,AWS,Cloud,953,9.53,7
+680,7,Tableau,Data Science,913,9.13,8
+681,7,Windows,Operating Systems,913,9.13,9
+682,7,Linux,Operating Systems,872,8.72,10
+683,7,JavaScript,Programming Languages,784,7.84,11
+684,7,Hadoop,Data Engineering,767,7.67,12
+685,7,Data Warehousing,Data Engineering,727,7.27,13
+686,7,Oracle,Databases,713,7.13,14
+687,7,Apache Spark,Data Engineering,689,6.89,15
+688,7,ETL,Data Engineering,684,6.84,16
+689,7,Microsoft Azure,Cloud,637,6.37,17
+690,7,SQL Server,Databases,618,6.18,18
+691,7,Data Visualization,Data Science,602,6.02,19
+692,7,HTML,Frontend,554,5.54,20
+693,7,C++,Programming Languages,514,5.14,21
+694,7,C,Programming Languages,456,4.56,22
+695,7,Apache Hive,Big Data,420,4.2,23
+696,7,Information Security,Cybersecurity,403,4.03,24
+697,7,CSS,Frontend,382,3.82,25
+698,7,Scala,Programming Languages,381,3.81,26
+699,7,Git,Version Control,372,3.72,27
+700,7,CI/CD,DevOps,371,3.71,28
+701,7,MySQL,Databases,361,3.61,29
+702,7,Deep Learning,AI/ML,346,3.46,30
+703,7,React,Frontend,325,3.25,31
+704,7,Google Cloud,Cloud,320,3.2,32
+705,7,Cybersecurity,Cybersecurity,310,3.1,33
+706,7,Linux Shell,Tools/Platforms,271,2.71,34
+707,7,Kafka,Data Engineering,264,2.64,35
+708,7,Power BI,Data Science,264,2.64,36
+709,7,Natural Language Processing,AI/ML,257,2.57,37
+710,7,Node.js,Backend,244,2.44,38
+711,7,Docker,DevOps,243,2.43,39
+712,7,Web Services,Web,238,2.38,40
+713,7,PHP,Programming Languages,237,2.37,41
+714,7,TensorFlow,AI/ML,237,2.37,42
+715,7,PostgreSQL,Databases,231,2.31,43
+716,7,MongoDB,Databases,225,2.25,44
+717,7,.NET,Backend,223,2.23,45
+718,7,Ruby,Programming Languages,216,2.16,46
+719,7,PowerShell,Tools/Platforms,209,2.09,47
+720,7,XML,Web,206,2.06,48
+721,7,Go,Programming Languages,202,2.02,49
+722,7,Angular,Frontend,194,1.94,50
+723,7,Cassandra,Databases,190,1.9,51
+724,7,Spring,Backend,184,1.84,52
+725,7,Jenkins,DevOps,182,1.82,53
+726,7,Jira,Tools/Platforms,180,1.8,54
+727,7,Android,Mobile,175,1.75,55
+728,7,JSON,Web,172,1.72,56
+729,7,Computer Vision,AI/ML,168,1.68,57
+730,7,MapReduce,Big Data,157,1.57,58
+731,7,iOS,Mobile,156,1.56,59
+732,7,GitHub,Version Control,142,1.42,60
+733,7,Kubernetes,DevOps,141,1.41,61
+734,7,jQuery,Frontend,137,1.37,62
+735,7,HBase,Big Data,132,1.32,63
+736,7,Amazon S3,Cloud,125,1.25,64
+737,7,Ansible,DevOps,117,1.17,65
+738,7,REST API,Web,111,1.11,66
+739,7,Elasticsearch,Databases,101,1.01,67
+740,7,SIEM,Cybersecurity,94,0.94,68
+741,7,Redis,Databases,91,0.91,69
+742,7,Amazon EC2,Cloud,88,0.88,70
+743,7,Scikit-learn,AI/ML,86,0.86,71
+744,7,Pandas,Data Engineering,83,0.83,72
+745,7,ASP.NET,Backend,75,0.75,73
+746,7,Bootstrap,Frontend,73,0.73,74
+747,7,AWS Lambda,Cloud,73,0.73,75
+748,7,macOS,Operating Systems,73,0.73,76
+749,7,Ruby on Rails,Backend,67,0.67,77
+750,7,PyTorch,AI/ML,63,0.63,78
+751,7,Confluence,Tools/Platforms,62,0.62,79
+752,7,Airflow,Data Engineering,61,0.61,80
+753,7,Keras,AI/ML,60,0.6,81
+754,7,NumPy,Data Engineering,57,0.57,82
+755,7,DynamoDB,Databases,57,0.57,83
+756,7,TypeScript,Programming Languages,57,0.57,84
+757,7,Terraform,DevOps,52,0.52,85
+758,7,Penetration Testing,Cybersecurity,49,0.49,86
+759,7,Spring Boot,Backend,47,0.47,87
+760,7,Django,Backend,46,0.46,88
+761,7,Selenium,Testing/QA,43,0.43,89
+762,7,Vue.js,Frontend,43,0.43,90
+763,7,Flask,Backend,42,0.42,91
+764,7,Bitbucket,Version Control,39,0.39,92
+765,7,Swift,Programming Languages,37,0.37,93
+766,7,Jupyter Notebook,Data Science,30,0.3,94
+767,7,Hibernate,Backend,28,0.28,95
+768,7,React Native,Mobile,26,0.26,96
+769,7,JUnit,Testing/QA,26,0.26,97
+770,7,OWASP,Cybersecurity,26,0.26,98
+771,7,GraphQL,Web,20,0.2,99
+772,7,Kotlin,Programming Languages,12,0.12,100
+773,7,Xamarin,Mobile,9,0.09,101
+774,7,JMeter,Testing/QA,8,0.08,102
+775,7,GitLab,Version Control,8,0.08,103
+776,7,Express.js,Backend,8,0.08,104
+777,7,Postman,Testing/QA,6,0.06,105
+778,7,Ethical Hacking,Cybersecurity,5,0.05,106
+779,7,Databricks,Big Data,5,0.05,107
+780,7,Cypress,Testing/QA,5,0.05,108
+781,7,Rust,Programming Languages,4,0.04,109
+782,7,Visual Studio Code,Tools/Platforms,3,0.03,110
+783,7,Next.js,Frontend,2,0.02,111
+784,7,TestNG,Testing/QA,1,0.01,112

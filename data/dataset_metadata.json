@@ -1,0 +1,64 @@
+{
+  "dataset_name": "IT Job Posts Descriptions",
+  "source": "Kaggle (George Papachristou)",
+  "source_url": "https://www.kaggle.com/datasets/mscgeorges/itjobpostdescriptions",
+  "license": "CC0: Public Domain",
+  "retrieval_date": "not recorded; dataset existed before Phase 1 inspection on 2026-09-09",
+  "raw_filename": "JobsDataset.csv",
+  "row_count": 10000,
+  "column_count": 4,
+  "columns": [
+    {
+      "name": "ID",
+      "data_type": "int64"
+    },
+    {
+      "name": "Query",
+      "data_type": "object"
+    },
+    {
+      "name": "Job Title",
+      "data_type": "object"
+    },
+    {
+      "name": "Description",
+      "data_type": "object"
+    }
+  ],
+  "missing_value_summary": {
+    "ID": 0,
+    "Query": 0,
+    "Job Title": 0,
+    "Description": 0
+  },
+  "duplicate_count": 0,
+  "unique_job_title_count": 7615,
+  "unique_query_count": 25,
+  "unique_queries": [
+    "Artificial Intelligence",
+    "Big Data Engineer",
+    "Business Analyst",
+    "Business Intelligence Analyst",
+    "Cloud Architect",
+    "Cloud Services Developer",
+    "Data Analyst",
+    "Data Architect",
+    "Data Engineer",
+    "Data Quality Manager",
+    "Data Scientist",
+    "Data Visualization Expert",
+    "Data Warehousing",
+    "Data and Analytics Manager",
+    "Database Administrator",
+    "Deep Learning",
+    "Full Stack Developer",
+    "IT Consultant",
+    "IT Systems Administrator",
+    "Information Security Analyst",
+    "Machine Learning",
+    "Network Architect",
+    "Statistics",
+    "Technical Operations",
+    "Technology Integration"
+  ]
+}

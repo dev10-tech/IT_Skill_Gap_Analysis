@@ -1,0 +1,119 @@
+id,role_id,skill_name,demand_percentage,skill_tier,job_frequency
+119,1,JavaScript,18.0,Must-Have,36
+120,1,Java,16.5,Must-Have,33
+121,1,AWS,15.0,Must-Have,30
+122,1,Python,14.5,Nice-to-Have,29
+123,1,HTML,14.5,Nice-to-Have,29
+124,1,SQL,14.0,Nice-to-Have,28
+125,1,CI/CD,14.0,Nice-to-Have,28
+126,1,Linux,13.5,Nice-to-Have,27
+127,1,CSS,11.5,Nice-to-Have,23
+128,1,Git,9.5,Nice-to-Have,19
+129,1,Windows,9.0,Nice-to-Have,18
+130,1,Microsoft Azure,9.0,Nice-to-Have,18
+131,1,Node.js,8.0,Nice-to-Have,16
+132,1,React,7.5,Optional,15
+133,1,MySQL,6.5,Optional,13
+134,1,Oracle,6.5,Optional,13
+135,1,Ruby,6.0,Optional,12
+136,1,PHP,6.0,Optional,12
+137,1,Docker,6.0,Optional,12
+138,1,Machine Learning,5.0,Optional,10
+139,1,SQL Server,5.0,Optional,10
+140,1,C,5.0,Optional,10
+141,1,Angular,5.0,Optional,10
+142,1,.NET,5.0,Optional,10
+143,1,Jenkins,5.0,Optional,10
+144,2,SQL,12.0,Must-Have,24
+145,2,Statistics,11.0,Must-Have,22
+146,2,Windows,10.0,Must-Have,20
+147,2,Oracle,5.0,Optional,10
+148,2,Python,5.0,Optional,10
+149,2,R,4.0,Optional,8
+150,2,SQL Server,3.5,Optional,7
+151,2,Linux,3.5,Optional,7
+152,2,Linux Shell,3.5,Optional,7
+153,2,C,2.5,Optional,5
+154,3,SQL,66.0,Must-Have,132
+155,3,Python,38.0,Must-Have,76
+156,3,R,32.0,Must-Have,64
+157,3,Data Warehousing,28.5,Must-Have,57
+158,3,Statistics,26.5,Must-Have,53
+159,3,Tableau,26.5,Must-Have,53
+160,3,ETL,23.5,Must-Have,47
+161,3,Data Visualization,23.0,Must-Have,46
+162,3,Machine Learning,20.0,Must-Have,40
+163,3,Hadoop,19.5,Nice-to-Have,39
+164,3,Apache Spark,16.0,Nice-to-Have,32
+165,3,Java,15.0,Nice-to-Have,30
+166,3,SQL Server,13.0,Nice-to-Have,26
+167,3,Apache Hive,11.5,Nice-to-Have,23
+168,3,Oracle,11.0,Nice-to-Have,22
+169,3,Power BI,9.5,Nice-to-Have,19
+170,3,Scala,9.0,Nice-to-Have,18
+171,3,AWS,8.0,Nice-to-Have,16
+172,3,Microsoft Azure,7.0,Optional,14
+173,3,Kafka,6.5,Optional,13
+174,3,Linux,6.0,Optional,12
+175,3,HBase,6.0,Optional,12
+176,4,Machine Learning,89.0,Must-Have,178
+177,4,Python,73.5,Must-Have,147
+178,4,Deep Learning,45.0,Must-Have,90
+179,4,R,43.5,Must-Have,87
+180,4,Statistics,36.5,Must-Have,73
+181,4,Java,30.5,Must-Have,61
+182,4,C++,30.5,Must-Have,61
+183,4,TensorFlow,29.5,Must-Have,59
+184,4,Apache Spark,25.5,Must-Have,51
+185,4,SQL,25.0,Must-Have,50
+186,4,Natural Language Processing,22.0,Must-Have,44
+187,4,Computer Vision,20.5,Must-Have,41
+188,4,Hadoop,20.0,Must-Have,40
+189,4,Scala,16.0,Nice-to-Have,32
+190,4,AWS,15.5,Nice-to-Have,31
+191,4,PyTorch,13.0,Nice-to-Have,26
+192,4,C,13.0,Nice-to-Have,26
+193,4,Scikit-learn,11.5,Nice-to-Have,23
+194,4,Apache Hive,10.0,Nice-to-Have,20
+195,4,Linux,8.5,Nice-to-Have,17
+196,4,Keras,8.5,Nice-to-Have,17
+197,4,NumPy,6.5,Optional,13
+198,4,Data Visualization,6.0,Optional,12
+199,4,Pandas,6.0,Optional,12
+200,4,JavaScript,5.5,Optional,11
+201,4,Microsoft Azure,5.5,Optional,11
+202,4,Git,5.0,Optional,10
+203,5,Information Security,48.0,Must-Have,96
+204,5,Windows,33.0,Must-Have,66
+205,5,Cybersecurity,29.5,Must-Have,59
+206,5,Linux,28.0,Must-Have,56
+207,5,SIEM,17.0,Nice-to-Have,34
+208,5,Python,13.5,Nice-to-Have,27
+209,5,AWS,13.5,Nice-to-Have,27
+210,5,Microsoft Azure,11.5,Nice-to-Have,23
+211,5,iOS,9.0,Nice-to-Have,18
+212,5,Penetration Testing,8.0,Nice-to-Have,16
+213,5,SQL,7.0,Optional,14
+214,5,Machine Learning,7.0,Optional,14
+215,5,Google Cloud,5.5,Optional,11
+216,6,Google Cloud,40.34,Must-Have,48
+217,6,Python,34.45,Must-Have,41
+218,6,Java,29.41,Must-Have,35
+219,6,Machine Learning,28.57,Must-Have,34
+220,6,SQL,21.85,Must-Have,26
+221,6,C++,18.49,Nice-to-Have,22
+222,6,Android,18.49,Nice-to-Have,22
+223,6,Go,16.81,Nice-to-Have,20
+224,6,JavaScript,16.81,Nice-to-Have,20
+225,6,C,15.13,Nice-to-Have,18
+226,6,Statistics,10.08,Nice-to-Have,12
+227,6,Natural Language Processing,8.4,Nice-to-Have,10
+228,6,R,7.56,Optional,9
+229,6,Tableau,7.56,Optional,9
+230,6,Linux,6.72,Optional,8
+231,6,CI/CD,6.72,Optional,8
+232,6,HTML,6.72,Optional,8
+233,6,Deep Learning,5.88,Optional,7
+234,6,Hadoop,5.04,Optional,6
+235,6,ETL,5.04,Optional,6
+236,6,Data Visualization,5.04,Optional,6

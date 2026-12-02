@@ -1,0 +1,121 @@
+id,name,normalized_name,category,aliases,active
+1,Java,java,Programming Languages,"[""Java SE""]",1
+2,Python,python,Programming Languages,"[""Python 3"", ""Python3""]",1
+3,C,c,Programming Languages,"[""C Language""]",1
+4,C++,c++,Programming Languages,"[""CPP"", ""C Plus Plus""]",1
+5,C#,c#,Programming Languages,"[""C Sharp"", ""CSharp""]",1
+6,JavaScript,javascript,Programming Languages,"[""JS"", ""Javascript"", ""Java Script""]",1
+7,TypeScript,typescript,Programming Languages,"[""TS"", ""Type Script""]",1
+8,Go,go,Programming Languages,"[""Golang"", ""Go Language""]",1
+9,Rust,rust,Programming Languages,[],1
+10,PHP,php,Programming Languages,[],1
+11,Ruby,ruby,Programming Languages,[],1
+12,Kotlin,kotlin,Programming Languages,[],1
+13,Swift,swift,Programming Languages,[],1
+14,R,r,Programming Languages,"[""R Language""]",1
+15,Scala,scala,Programming Languages,[],1
+16,React,react,Frontend,"[""ReactJS"", ""React.js"", ""React JS""]",1
+17,Angular,angular,Frontend,[],1
+18,Vue.js,vue.js,Frontend,"[""Vue"", ""VueJS"", ""Vue JS""]",1
+19,HTML,html,Frontend,"[""HTML5""]",1
+20,CSS,css,Frontend,"[""CSS3""]",1
+21,Bootstrap,bootstrap,Frontend,"[""Bootstrap CSS""]",1
+22,Tailwind CSS,tailwind css,Frontend,"[""Tailwind"", ""TailwindCSS""]",1
+23,Next.js,next.js,Frontend,"[""NextJS"", ""Next JS""]",1
+24,jQuery,jquery,Frontend,"[""JQuery""]",1
+25,Spring,spring,Backend,"[""Spring Framework""]",1
+26,Spring Boot,spring boot,Backend,"[""SpringBoot""]",1
+27,Hibernate,hibernate,Backend,[],1
+28,Node.js,node.js,Backend,"[""NodeJS"", ""Node JS""]",1
+29,Express.js,express.js,Backend,"[""ExpressJS"", ""Express JS""]",1
+30,Django,django,Backend,[],1
+31,Flask,flask,Backend,[],1
+32,FastAPI,fastapi,Backend,"[""Fast API""]",1
+33,.NET,.net,Backend,"[""DotNet"", ""Dot Net""]",1
+34,ASP.NET,asp.net,Backend,"[""ASP Net""]",1
+35,Ruby on Rails,ruby on rails,Backend,"[""Rails""]",1
+36,REST API,rest api,Web,"[""RESTful API"", ""REST APIs""]",1
+37,GraphQL,graphql,Web,[],1
+38,JSON,json,Web,[],1
+39,XML,xml,Web,[],1
+40,Web Services,web services,Web,[],1
+41,Android,android,Mobile,"[""Android Development""]",1
+42,iOS,ios,Mobile,"[""iOS Development""]",1
+43,Flutter,flutter,Mobile,[],1
+44,React Native,react native,Mobile,"[""ReactNative""]",1
+45,Xamarin,xamarin,Mobile,[],1
+46,SQL,sql,Databases,"[""Structured Query Language""]",1
+47,MySQL,mysql,Databases,"[""My SQL""]",1
+48,PostgreSQL,postgresql,Databases,"[""Postgres"", ""Postgre SQL""]",1
+49,Oracle,oracle,Databases,"[""Oracle Database""]",1
+50,SQL Server,sql server,Databases,"[""Microsoft SQL Server"", ""MSSQL""]",1
+51,MongoDB,mongodb,Databases,"[""Mongo""]",1
+52,Redis,redis,Databases,[],1
+53,Cassandra,cassandra,Databases,"[""Apache Cassandra""]",1
+54,DynamoDB,dynamodb,Databases,"[""Amazon DynamoDB""]",1
+55,Elasticsearch,elasticsearch,Databases,"[""ElasticSearch""]",1
+56,AWS,aws,Cloud,"[""Amazon Web Services""]",1
+57,Microsoft Azure,microsoft azure,Cloud,"[""Azure""]",1
+58,Google Cloud,google cloud,Cloud,"[""GCP"", ""Google Cloud Platform""]",1
+59,Amazon EC2,amazon ec2,Cloud,"[""EC2""]",1
+60,Amazon S3,amazon s3,Cloud,"[""S3""]",1
+61,AWS Lambda,aws lambda,Cloud,"[""Lambda""]",1
+62,Azure DevOps,azure devops,Cloud,[],1
+63,Docker,docker,DevOps,[],1
+64,Kubernetes,kubernetes,DevOps,"[""K8s""]",1
+65,Jenkins,jenkins,DevOps,[],1
+66,GitHub Actions,github actions,DevOps,"[""GitHub Action""]",1
+67,GitLab CI/CD,gitlab ci/cd,DevOps,"[""GitLab CI"", ""GitLab CI CD""]",1
+68,Terraform,terraform,DevOps,[],1
+69,Ansible,ansible,DevOps,[],1
+70,CI/CD,ci/cd,DevOps,"[""Continuous Integration"", ""Continuous Delivery""]",1
+71,Pandas,pandas,Data Engineering,[],1
+72,NumPy,numpy,Data Engineering,[],1
+73,Apache Spark,apache spark,Data Engineering,"[""Spark""]",1
+74,Hadoop,hadoop,Data Engineering,"[""Apache Hadoop""]",1
+75,Kafka,kafka,Data Engineering,"[""Apache Kafka""]",1
+76,Airflow,airflow,Data Engineering,"[""Apache Airflow""]",1
+77,ETL,etl,Data Engineering,"[""Extract Transform Load""]",1
+78,Data Warehousing,data warehousing,Data Engineering,"[""Data Warehouse""]",1
+79,Tableau,tableau,Data Science,[],1
+80,Power BI,power bi,Data Science,"[""PowerBI""]",1
+81,Statistics,statistics,Data Science,[],1
+82,Data Visualization,data visualization,Data Science,"[""Data Visualisation""]",1
+83,Jupyter Notebook,jupyter notebook,Data Science,"[""Jupyter""]",1
+84,Scikit-learn,scikit-learn,AI/ML,"[""Scikit Learn"", ""sklearn""]",1
+85,TensorFlow,tensorflow,AI/ML,"[""Tensor Flow""]",1
+86,PyTorch,pytorch,AI/ML,"[""Py Torch""]",1
+87,Keras,keras,AI/ML,[],1
+88,Machine Learning,machine learning,AI/ML,"[""ML""]",1
+89,Deep Learning,deep learning,AI/ML,"[""DL""]",1
+90,Natural Language Processing,natural language processing,AI/ML,"[""NLP""]",1
+91,Computer Vision,computer vision,AI/ML,[],1
+92,Selenium,selenium,Testing/QA,[],1
+93,JUnit,junit,Testing/QA,[],1
+94,TestNG,testng,Testing/QA,[],1
+95,Cypress,cypress,Testing/QA,[],1
+96,Playwright,playwright,Testing/QA,[],1
+97,Postman,postman,Testing/QA,[],1
+98,JMeter,jmeter,Testing/QA,"[""Apache JMeter""]",1
+99,Cybersecurity,cybersecurity,Cybersecurity,"[""Cyber Security""]",1
+100,Ethical Hacking,ethical hacking,Cybersecurity,[],1
+101,Penetration Testing,penetration testing,Cybersecurity,"[""Pen Testing"", ""Pentesting""]",1
+102,OWASP,owasp,Cybersecurity,[],1
+103,SIEM,siem,Cybersecurity,[],1
+104,Information Security,information security,Cybersecurity,"[""InfoSec""]",1
+105,Apache Hive,apache hive,Big Data,"[""Hive""]",1
+106,HBase,hbase,Big Data,"[""Apache HBase""]",1
+107,Databricks,databricks,Big Data,[],1
+108,MapReduce,mapreduce,Big Data,"[""Map Reduce""]",1
+109,Git,git,Version Control,[],1
+110,GitHub,github,Version Control,[],1
+111,GitLab,gitlab,Version Control,[],1
+112,Bitbucket,bitbucket,Version Control,[],1
+113,Visual Studio Code,visual studio code,Tools/Platforms,"[""VS Code"", ""VSCode""]",1
+114,Jira,jira,Tools/Platforms,[],1
+115,Confluence,confluence,Tools/Platforms,[],1
+116,Linux Shell,linux shell,Tools/Platforms,"[""Bash"", ""Shell Scripting""]",1
+117,PowerShell,powershell,Tools/Platforms,[],1
+118,Linux,linux,Operating Systems,[],1
+119,Windows,windows,Operating Systems,"[""Microsoft Windows""]",1
+120,macOS,macos,Operating Systems,"[""Mac OS"", ""OS X""]",1
